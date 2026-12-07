@@ -1,0 +1,19 @@
+{
+  "app_name": "GovContract Small-Cap Radar",
+  "updated_at": "2026-12-07T09:24:02.738026+00:00",
+  "run_date": "2026-12-07",
+  "gemini_model": "gemini-4-hydrogen",
+  "disclaimer": "Informational research only. Not financial advice.",
+  "summary": {
+    "fetched_awards": 201,
+    "new_awards": 201,
+    "today_count": 0,
+    "recent_count": 0,
+    "sectors": [],
+    "top_ticker": "NONE",
+    "top_headline": "No new qualifying small-cap awards yet."
+  },
+  "widget_slots": [],
+  "today_signals": [],
+  "recent_signals": []
+}
