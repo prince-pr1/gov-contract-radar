@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from src.models import ContractAward, StockSignal, TickerMatch
+from src.models import ContractAward, ReboundSignal, StockSignal, TickerMatch
 
 
 class ScannerDatabase:
@@ -72,6 +72,23 @@ class ScannerDatabase:
 
                 CREATE INDEX IF NOT EXISTS idx_daily_signals_run_date
                     ON daily_signals (run_date DESC, conviction_score DESC);
+
+                CREATE TABLE IF NOT EXISTS rebound_signals (
+                    ticker TEXT NOT NULL,
+                    run_date TEXT NOT NULL,
+                    company_name TEXT NOT NULL,
+                    theme TEXT NOT NULL,
+                    sector TEXT NOT NULL,
+                    rebound_score INTEGER NOT NULL,
+                    conviction_score INTEGER NOT NULL,
+                    verdict TEXT NOT NULL,
+                    signal_json TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (ticker, run_date)
+                );
+
+                CREATE INDEX IF NOT EXISTS idx_rebound_signals_run_date
+                    ON rebound_signals (run_date DESC, rebound_score DESC);
                 """
             )
 
@@ -216,6 +233,51 @@ class ScannerDatabase:
                 """
                 SELECT signal_json FROM daily_signals
                 ORDER BY run_date DESC, conviction_score DESC, contract_to_mcap_pct DESC
+                LIMIT ?
+                """,
+                (limit,),
+            ).fetchall()
+        return [json.loads(row["signal_json"]) for row in rows]
+
+    def save_rebound_signal(self, signal: ReboundSignal) -> None:
+        now = datetime.now(timezone.utc).isoformat()
+        payload = signal.to_widget_dict()
+        with self._connect() as conn:
+            conn.execute(
+                """
+                INSERT OR REPLACE INTO rebound_signals (
+                    ticker, run_date, company_name, theme, sector,
+                    rebound_score, conviction_score, verdict, signal_json, created_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    signal.metrics.ticker,
+                    signal.run_date,
+                    signal.metrics.company_name,
+                    signal.metrics.theme,
+                    signal.metrics.sector,
+                    signal.metrics.rebound_score,
+                    signal.analysis.conviction_score,
+                    signal.analysis.verdict,
+                    json.dumps(payload),
+                    now,
+                ),
+            )
+
+    def get_recent_rebound_signals(self, limit: int = 25) -> list[dict[str, Any]]:
+        """Returns latest unique rebound signal per ticker ordered by run_date and score."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT r.signal_json
+                FROM rebound_signals r
+                INNER JOIN (
+                    SELECT ticker, MAX(run_date) AS max_date
+                    FROM rebound_signals
+                    GROUP BY ticker
+                ) latest
+                    ON r.ticker = latest.ticker AND r.run_date = latest.max_date
+                ORDER BY r.run_date DESC, r.rebound_score DESC, r.conviction_score DESC
                 LIMIT ?
                 """,
                 (limit,),

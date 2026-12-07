@@ -8,9 +8,25 @@ import re
 from typing import Any
 
 from config import Settings
-from src.models import ContractAward, GeminiAnalysisSchema, MarketSnapshot
+from src.models import (
+    ContractAward,
+    GeminiAnalysisSchema,
+    MarketSnapshot,
+    ReboundAnalysisSchema,
+    ReboundMetrics,
+    SECCatalyst,
+)
 
 logger = logging.getLogger(__name__)
+
+REBOUND_SYSTEM_INSTRUCTION = (
+    "You are an institutional small- and mid-cap equity analyst specializing in asymmetric "
+    "rebound setups and pre-headline SEC catalysts (Form 4 insider buys, Form 8-K agreements, "
+    "13D/13G institutional stakes, and oversold pullbacks in high-conviction themes like nuclear "
+    "energy, space, defense drones, AI grid power, and biotech). Your top priority is separating "
+    "temporary dips in strong businesses from permanent value traps. Be brutally honest about "
+    "dilution, cash burn, regulatory delays, and debt risks. Never guarantee returns."
+)
 
 SYSTEM_INSTRUCTION = (
     "You are an institutional small-cap equity research analyst specializing in U.S. federal "
@@ -237,6 +253,160 @@ class GeminiAnalyst:
             expected_upside_pct_high=high_up,
             expected_timeframe="6-12 months",
             conviction_score=score,
+            risk_level=risk,
+            widget_headline=headline,
+        )
+
+    def analyze_rebound(
+        self,
+        metrics: ReboundMetrics,
+        catalyst: SECCatalyst,
+    ) -> tuple[ReboundAnalysisSchema, list[dict[str, str]], bool]:
+        """Classifies a Tab 2 candidate as a Strong Rebound Setup vs. Potential Value Trap."""
+        if not self.is_enabled:
+            return self._fallback_rebound_analysis(metrics, catalyst), [], False
+
+        prompt = self._build_rebound_prompt(metrics, catalyst)
+        base_kwargs: dict[str, Any] = {
+            "model": self.settings.gemini_model,
+            "input": prompt,
+            "system_instruction": REBOUND_SYSTEM_INSTRUCTION,
+            "response_format": {
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": ReboundAnalysisSchema.model_json_schema(),
+            },
+        }
+
+        attempts: list[dict[str, Any]] = []
+        if self.settings.enable_google_search_grounding:
+            attempts.append({**base_kwargs, "tools": [{"type": "google_search"}]})
+        attempts.append(base_kwargs)
+
+        last_error: Exception | None = None
+        for idx, kwargs in enumerate(attempts):
+            try:
+                interaction = self._client.interactions.create(**kwargs)
+                output_text = getattr(interaction, "output_text", None) or ""
+                if not output_text:
+                    raise ValueError("Empty output_text returned from Gemini API.")
+                analysis = ReboundAnalysisSchema.model_validate_json(
+                    _clean_json_text(output_text)
+                )
+                citations = _extract_citations(interaction)
+                return analysis, citations, True
+            except Exception as exc:
+                last_error = exc
+                if idx == 0 and len(attempts) > 1:
+                    logger.info(
+                        "Gemini Google Search grounding unavailable for rebound %s (%s); "
+                        "retrying with standard Gemini (Free-Tier compatible)...",
+                        metrics.ticker,
+                        exc,
+                    )
+                    continue
+
+        logger.warning(
+            "Gemini rebound analysis failed for %s (%s); using deterministic fallback.",
+            metrics.ticker,
+            last_error,
+        )
+        return self._fallback_rebound_analysis(metrics, catalyst), [], False
+
+    @staticmethod
+    def _build_rebound_prompt(metrics: ReboundMetrics, catalyst: SECCatalyst) -> str:
+        headlines_block = "\n".join(
+            f"- [{h.published_at or 'Recent'}] {h.title} ({h.publisher or 'News'})"
+            for h in metrics.recent_news[:5]
+        ) or "- No recent yfinance headlines available."
+
+        sec_tags = ", ".join(catalyst.summary_tags) or "None in the past 14 days"
+        rsi_str = f"{metrics.rsi_14:.1f}" if metrics.rsi_14 is not None else "N/A"
+        vol_str = f"{metrics.volume_ratio_20d:.2f}x" if metrics.volume_ratio_20d is not None else "N/A"
+        cash_str = f"${metrics.total_cash / 1e6:.1f}M" if metrics.total_cash is not None else "N/A"
+        debt_str = f"${metrics.total_debt / 1e6:.1f}M" if metrics.total_debt is not None else "N/A"
+        target_str = (
+            f"${metrics.analyst_target_mean:.2f} ({metrics.analyst_upside_pct:+.1f}% upside, "
+            f"{metrics.recommendation_key}, {metrics.analyst_count} analysts)"
+            if metrics.analyst_target_mean is not None and metrics.analyst_upside_pct is not None
+            else f"No consensus target ({metrics.recommendation_key})"
+        )
+
+        return (
+            f"Evaluate whether this pulled-back stock is a Strong Rebound Setup or a Value Trap:\n\n"
+            f"Company: {metrics.company_name} ({metrics.ticker})\n"
+            f"Theme: {metrics.theme} | Sector/Industry: {metrics.sector} / {metrics.industry}\n"
+            f"Market Cap: ${metrics.market_cap / 1e6:.1f}M | Price: ${metrics.current_price:.2f}\n"
+            f"52W Range: ${metrics.fifty_two_week_low:.2f} - ${metrics.fifty_two_week_high:.2f} "
+            f"(-{metrics.pct_below_52w_high:.1f}% off 52W high, +{metrics.pct_above_52w_low:.1f}% above 52W low)\n"
+            f"Technicals: RSI-14={rsi_str} | Volume vs 20D Avg={vol_str} | "
+            f"Green Reversal={metrics.is_green_reversal} | Quant Score={metrics.rebound_score}/100\n"
+            f"Balance Sheet: Cash={cash_str}, Debt={debt_str}, Healthy={metrics.balance_sheet_healthy}\n"
+            f"Wall Street Consensus: {target_str}\n"
+            f"Pre-Headline SEC Catalysts: {sec_tags} (Discovery: {catalyst.discovery_source})\n\n"
+            f"Recent Headlines:\n{headlines_block}\n\n"
+            f"Return structured JSON explaining why it dipped, why it can rebound, risks, and verdict."
+        )
+
+    @staticmethod
+    def _fallback_rebound_analysis(
+        metrics: ReboundMetrics,
+        catalyst: SECCatalyst,
+    ) -> ReboundAnalysisSchema:
+        sec_tags = ", ".join(catalyst.summary_tags)
+        if not metrics.balance_sheet_healthy:
+            verdict = "Potential Value Trap"
+        elif metrics.rebound_score >= 60:
+            verdict = "Strong Rebound Setup"
+        else:
+            verdict = "Speculative Watch"
+
+        if metrics.analyst_upside_pct is not None:
+            low_up = round(max(-10.0, metrics.analyst_upside_pct * 0.5), 1)
+            high_up = round(max(low_up + 10.0, metrics.analyst_upside_pct * 1.15), 1)
+        else:
+            low_up = round(max(10.0, metrics.pct_below_52w_high * 0.4), 1)
+            high_up = round(max(25.0, metrics.pct_below_52w_high * 0.9), 1)
+
+        conviction = max(1, min(10, round(metrics.rebound_score / 10)))
+        risk = "Very High" if metrics.market_cap < 500_000_000 or not metrics.balance_sheet_healthy else "High"
+
+        headline_parts = [f"{metrics.ticker} -{metrics.pct_below_52w_high:.0f}% off high"]
+        if catalyst.insider_buy_count > 0:
+            headline_parts.append(f"Insider Buy x{catalyst.insider_buy_count}")
+        elif metrics.analyst_upside_pct and metrics.analyst_upside_pct >= 25:
+            headline_parts.append(f"WS +{metrics.analyst_upside_pct:.0f}% target")
+        else:
+            headline_parts.append(f"Score {metrics.rebound_score}/100")
+        headline = " • ".join(headline_parts)[:75]
+
+        news_text = (
+            "; ".join(h.title for h in metrics.recent_news[:2])
+            if metrics.recent_news
+            else "No recent yfinance headlines."
+        )
+        filings_note = f"SEC EDGAR flags: {sec_tags}." if sec_tags else "Monitored via high-conviction thematic watchlist."
+
+        return ReboundAnalysisSchema(
+            verdict=verdict,
+            why_it_dipped=(
+                f"{metrics.ticker} is down {metrics.pct_below_52w_high:.1f}% from its 52-week high "
+                f"(${metrics.fifty_two_week_high:.2f}) in the {metrics.theme} theme"
+                + (f" with RSI-14 at {metrics.rsi_14:.1f}." if metrics.rsi_14 is not None else ".")
+            ),
+            why_it_can_rebound=(
+                f"Scores {metrics.rebound_score}/100 across pullback technicals, Wall Street targets, "
+                f"balance-sheet cushion, and SEC signals. {filings_note}"
+            ),
+            recent_news_and_filings=f"{filings_note} Latest headlines: {news_text}",
+            key_risks=(
+                "High-beta thematic stocks can stay volatile or issue equity (dilution) during "
+                "pullbacks; verify upcoming earnings and cash runway before sizing any position."
+            ),
+            expected_upside_pct_low=low_up,
+            expected_upside_pct_high=high_up,
+            expected_timeframe="6-18 months",
+            conviction_score=conviction,
             risk_level=risk,
             widget_headline=headline,
         )

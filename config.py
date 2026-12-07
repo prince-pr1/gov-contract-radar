@@ -24,7 +24,9 @@ class Settings:
     data_dir: Path = BASE_DIR / "data"
     db_path: Path = BASE_DIR / "data" / "gov_contracts.db"
     sec_tickers_cache: Path = BASE_DIR / "data" / "sec_company_tickers.json"
+    eu_tickers_path: Path = BASE_DIR / "data" / "eu_company_tickers.json"
     manual_overrides_path: Path = BASE_DIR / "data" / "manual_overrides.json"
+    thematic_watchlist_path: Path = BASE_DIR / "data" / "thematic_watchlist.json"
     downloaded_pdfs_dir: Path = BASE_DIR / "data" / "downloaded_pdfs"
     incoming_pdfs_dir: Path = BASE_DIR / "incoming_pdfs"
     reports_dir: Path = BASE_DIR / "reports"
@@ -39,6 +41,13 @@ class Settings:
     api_page_limit: int = int(os.getenv("API_PAGE_LIMIT", "100"))
     fuzzy_match_threshold: float = float(os.getenv("FUZZY_MATCH_THRESHOLD", "90.0"))
 
+    # Tab 2: Pre-Headline Rebound Gems criteria
+    rebound_max_market_cap: float = float(os.getenv("REBOUND_MAX_MARKET_CAP", "15000000000"))  # Up to $15B (small + mid-cap themes like OKLO)
+    rebound_min_pullback_pct: float = float(os.getenv("REBOUND_MIN_PULLBACK_PCT", "20.0"))  # Down >= 20% from 52W high
+    rebound_min_score: int = int(os.getenv("REBOUND_MIN_SCORE", "35"))  # Minimum 0-100 multi-factor score
+    rebound_max_candidates: int = int(os.getenv("REBOUND_MAX_CANDIDATES", "12"))  # Top picks sent to Gemini & dashboard
+    sec_catalyst_lookback_days: int = int(os.getenv("SEC_CATALYST_LOOKBACK_DAYS", "14"))
+
     # Gemini API
     gemini_api_key: str = os.getenv("GEMINI_API_KEY", "").strip()
     gemini_model: str = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
@@ -48,6 +57,9 @@ class Settings:
 
     # External endpoints & headers
     usaspending_base_url: str = "https://api.usaspending.gov/api/v2"
+    eu_ted_search_url: str = "https://api.ted.europa.eu/v3/notices/search"
+    eu_ted_max_pages: int = int(os.getenv("EU_TED_MAX_PAGES", "3"))
+    enable_eu_ted: bool = os.getenv("ENABLE_EU_TED", "true").lower() in {"1", "true", "yes"}
     sec_tickers_url: str = "https://www.sec.gov/files/company_tickers.json"
     sec_user_agent: str = os.getenv(
         "SEC_USER_AGENT", "GovContractScanner/1.0 (contact@example.com)"

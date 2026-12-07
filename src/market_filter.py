@@ -9,6 +9,7 @@ from typing import Any, Callable
 import yfinance as yf
 
 from config import Settings
+from src.currency import detect_region_from_ticker, normalize_currency_and_price, to_usd
 from src.models import MarketSnapshot, NewsHeadline
 
 logger = logging.getLogger(__name__)
@@ -120,15 +121,28 @@ class MarketFilter:
             self._snapshot_cache[symbol] = None
             return None
 
+        raw_currency = info.get("currency") or info.get("financialCurrency") or "USD"
+        norm_currency, norm_price, price_div = normalize_currency_and_price(raw_currency, current_price)
+        current_price = norm_price or current_price
+        low_52w = low_52w / price_div
+        high_52w = (high_52w / price_div) if high_52w else current_price
+
         pct_above_low = ((current_price - low_52w) / low_52w) * 100.0
-        target_mean = _safe_float(info.get("targetMeanPrice"))
-        target_high = _safe_float(info.get("targetHighPrice"))
-        target_low = _safe_float(info.get("targetLowPrice"))
+        raw_t_mean = _safe_float(info.get("targetMeanPrice"))
+        raw_t_high = _safe_float(info.get("targetHighPrice"))
+        raw_t_low = _safe_float(info.get("targetLowPrice"))
+        target_mean = raw_t_mean / price_div if raw_t_mean is not None else None
+        target_high = raw_t_high / price_div if raw_t_high is not None else None
+        target_low = raw_t_low / price_div if raw_t_low is not None else None
         analyst_upside_pct = (
             ((target_mean - current_price) / current_price) * 100.0
             if target_mean is not None and current_price > 0
             else None
         )
+
+        # Market cap is reported in major currency units (e.g. GBP even when price is GBp)
+        market_cap_usd = to_usd(market_cap, norm_currency)
+        region = detect_region_from_ticker(symbol)
 
         try:
             raw_news = getattr(yf_ticker, "news", None)
@@ -138,13 +152,14 @@ class MarketFilter:
 
         snapshot = MarketSnapshot(
             ticker=symbol,
-            company_name=str(info.get("shortName") or info.get("longName") or symbol).strip(),
+            company_name=" ".join(str(info.get("shortName") or info.get("longName") or symbol).split()),
             sector=str(info.get("sector") or "Uncategorized").strip(),
             industry=str(info.get("industry") or "General").strip(),
             market_cap=market_cap,
+            market_cap_usd=market_cap_usd,
             current_price=current_price,
             fifty_two_week_low=low_52w,
-            fifty_two_week_high=high_52w or current_price,
+            fifty_two_week_high=high_52w,
             pct_above_52w_low=pct_above_low,
             analyst_target_mean=target_mean,
             analyst_target_high=target_high,
@@ -153,6 +168,8 @@ class MarketFilter:
             recommendation_key=str(info.get("recommendationKey") or "none").strip(),
             analyst_count=int(info.get("numberOfAnalystOpinions") or 0),
             recent_news=recent_news,
+            region=region,
+            currency=norm_currency,
         )
         self._snapshot_cache[symbol] = snapshot
         return snapshot
@@ -160,7 +177,8 @@ class MarketFilter:
     def qualifies(self, snapshot: MarketSnapshot | None) -> bool:
         if snapshot is None:
             return False
-        is_small_cap = 0 < snapshot.market_cap < self.settings.max_market_cap
+        mcap_usd = snapshot.market_cap_usd if snapshot.market_cap_usd is not None else snapshot.market_cap
+        is_small_cap = 0 < mcap_usd < self.settings.max_market_cap
         near_52w_low = snapshot.pct_above_52w_low <= self.settings.max_pct_above_52w_low
         return is_small_cap and near_52w_low
 

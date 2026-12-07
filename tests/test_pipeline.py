@@ -10,12 +10,25 @@ from unittest.mock import MagicMock
 import pytest
 
 from config import Settings
+from src.currency import detect_region_from_ticker, normalize_currency_and_price, to_usd
 from src.db import ScannerDatabase
+from src.eu_ted_client import EUTEDClient
 from src.gemini_analyst import GeminiAnalyst
 from src.market_filter import MarketFilter
-from src.models import ContractAward, GeminiAnalysisSchema, MarketSnapshot, StockSignal, TickerMatch
+from src.models import (
+    ContractAward,
+    GeminiAnalysisSchema,
+    MarketSnapshot,
+    ReboundAnalysisSchema,
+    ReboundSignal,
+    SECCatalyst,
+    StockSignal,
+    TickerMatch,
+)
 from src.pdf_parser import PDFContractParser, parse_dollar_amount
+from src.rebound_screener import ReboundScreener, compute_rsi
 from src.report_generator import ReportGenerator
+from src.sec_catalyst_scanner import parse_form4_xml_purchases
 from src.ticker_matcher import TickerMatcher, normalize_company_name
 from src.usaspending_client import USASpendingClient
 
@@ -435,3 +448,213 @@ def test_gemini_analyst_fallback_without_api_key(tmp_path: Path) -> None:
     assert citations == []
     assert 1 <= analysis.conviction_score <= 10
     assert "DEMO" in analysis.widget_headline
+
+
+def test_sec_form4_xml_open_market_purchase_parser() -> None:
+    sample_xml = """<?xml version="1.0"?>
+    <ownershipDocument>
+      <reportingOwner>
+        <reportingOwnerId>
+          <rptOwnerName>DEWITTE JACOB</rptOwnerName>
+        </reportingOwnerId>
+      </reportingOwner>
+      <nonDerivativeTable>
+        <nonDerivativeTransaction>
+          <transactionCoding><transactionCode>P</transactionCode></transactionCoding>
+          <transactionAmounts>
+            <transactionShares><value>15000</value></transactionShares>
+            <transactionPricePerShare><value>18.50</value></transactionPricePerShare>
+          </transactionAmounts>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+          <transactionCoding><transactionCode>A</transactionCode></transactionCoding>
+          <transactionAmounts>
+            <transactionShares><value>50000</value></transactionShares>
+            <transactionPricePerShare><value>0</value></transactionPricePerShare>
+          </transactionAmounts>
+        </nonDerivativeTransaction>
+      </nonDerivativeTable>
+    </ownershipDocument>"""
+
+    buys, total_val, names = parse_form4_xml_purchases(sample_xml)
+    assert buys == 1  # Ignores 'A' (grant), counts only 'P' (open-market purchase)
+    assert total_val == pytest.approx(277_500.0)
+    assert names == ["Dewitte Jacob"]
+
+
+def test_rebound_screener_scoring_rsi_and_report_integration(tmp_path: Path) -> None:
+    import pandas as pd
+
+    settings = _make_settings(tmp_path)
+    db = ScannerDatabase(settings.db_path)
+
+    # Steadily declining closes followed by a high-volume green reversal day
+    closes = [30.0 - i * 0.5 for i in range(24)] + [18.9]
+    opens = [c + 0.1 for c in closes[:-1]] + [18.1]
+    volumes = [1_000_000] * 24 + [2_500_000]
+    hist_df = pd.DataFrame({"Open": opens, "Close": closes, "Volume": volumes})
+
+    rsi = compute_rsi(closes, period=14)
+    assert rsi is not None and rsi < 35.0
+
+    fake_info = {
+        "shortName": "Oklo Inc.",
+        "sector": "Utilities",
+        "industry": "Independent Power Producers",
+        "marketCap": 2_400_000_000,
+        "currentPrice": 18.90,
+        "fiftyTwoWeekLow": 15.00,
+        "fiftyTwoWeekHigh": 32.00,
+        "targetMeanPrice": 30.00,
+        "recommendationKey": "buy",
+        "numberOfAnalystOpinions": 6,
+        "totalCash": 280_000_000,
+        "totalDebt": 5_000_000,
+    }
+
+    def fake_factory(_symbol: str) -> object:
+        return types.SimpleNamespace(
+            info=fake_info,
+            fast_info={},
+            news=[],
+            history=lambda period="3mo", interval="1d": hist_df,
+        )
+
+    catalyst = SECCatalyst(
+        ticker="OKLO",
+        cik="0001849056",
+        insider_buy_count=2,
+        insider_buy_value_usd=277_500.0,
+        insider_names=["Dewitte Jacob"],
+        recent_8k_count=1,
+        recent_8k_items=["1.01"],
+        latest_filing_date="2026-12-06",
+        filing_urls=["https://www.sec.gov/Archives/edgar/data/1849056/sample.htm"],
+        discovery_source="watchlist",
+    )
+
+    screener = ReboundScreener(settings, ticker_factory=fake_factory)
+    metrics = screener.evaluate_ticker("OKLO", "Nuclear & Clean Power", catalyst)
+    assert metrics is not None
+    assert metrics.rebound_score >= 80
+    assert metrics.balance_sheet_healthy is True
+    assert metrics.is_green_reversal is True
+    assert metrics.score_breakdown["insider_buying"] == 25
+    assert metrics.score_breakdown["sec_filings"] == 12
+
+    analyst = GeminiAnalyst(settings)
+    analysis, citations, used = analyst.analyze_rebound(metrics, catalyst)
+    assert used is False
+    assert analysis.verdict == "Strong Rebound Setup"
+
+    reb_signal = ReboundSignal(
+        run_date="2026-12-07",
+        metrics=metrics,
+        catalyst=catalyst,
+        analysis=analysis,
+        citations=citations,
+        gemini_used=used,
+    )
+    db.save_rebound_signal(reb_signal)
+    stored_rebounds = db.get_recent_rebound_signals()
+    assert len(stored_rebounds) == 1
+    assert stored_rebounds[0]["ticker"] == "OKLO"
+
+    reporter = ReportGenerator(settings)
+    report_path = reporter.generate_markdown_report(
+        run_date="2026-12-07",
+        signals=[],
+        stats={"fetched_awards": 50, "new_awards": 10, "rebound_candidates_scanned": 20},
+        rebound_signals=[reb_signal],
+    )
+    feed_path = reporter.generate_widget_feed(
+        run_date="2026-12-07",
+        today_signals=[],
+        recent_history=[],
+        stats={"fetched_awards": 50, "new_awards": 10, "rebound_candidates_scanned": 20},
+        rebound_signals=[reb_signal],
+        recent_rebounds=stored_rebounds,
+    )
+
+    md_text = report_path.read_text(encoding="utf-8")
+    assert "Tab 2: Pre-Headline Rebound Gems" in md_text
+    assert "**OKLO**" in md_text
+    assert "Strong Rebound Setup" in md_text
+
+    feed = json.loads(feed_path.read_text(encoding="utf-8"))
+    assert feed["summary"]["rebound_count"] == 1
+    assert feed["rebound_widget_slots"][0]["ticker"] == "OKLO"
+    # When Tab 1 is empty, widget_slots falls back to Tab 2 so S25 widget is never blank!
+    assert feed["widget_slots"][0]["ticker"] == "OKLO"
+
+    html_text = (settings.docs_dir / "index.html").read_text(encoding="utf-8")
+    assert "gov_radar_bookmarks_v1" in html_text
+    assert "Rebound Gems" in html_text
+    assert "★ Saved" in html_text
+    assert "🇪🇺 Europe" in html_text
+
+
+def test_eu_ted_notice_parsing_eu_ticker_matching_and_gbp_pence_normalization(tmp_path: Path) -> None:
+    settings = _make_settings(tmp_path)
+
+    # 1. EU TED API v3 multilingual notice parsing
+    ted_notice = {
+        "publication-number": "741234-2026",
+        "notice-title": {"eng": ["Maritime drone defense sensor suite"], "fra": ["Capteurs navals"]},
+        "buyer-name": {"fra": ["Ministere des Armees"]},
+        "buyer-country": ["FRA"],
+        "publication-date": "2026-12-06+01:00",
+        "winner-name": {"fra": ["Exail Technologies SA"]},
+        "total-value": 18_500_000,
+        "total-value-cur": "EUR",
+        "classification-cpv": ["35720000"],
+    }
+    eu_awards = EUTEDClient._parse_notice(ted_notice, min_amount_usd=500_000)
+    assert len(eu_awards) == 1
+    assert eu_awards[0].award_id == "TED-741234-2026"
+    assert eu_awards[0].region == "EU"
+    assert eu_awards[0].currency == "EUR"
+    assert eu_awards[0].amount_usd == pytest.approx(to_usd(18_500_000, "EUR"))
+    assert eu_awards[0].source_url == "https://ted.europa.eu/en/notice/-/detail/741234-2026"
+
+    # 2. EU public company matching with European legal suffixes
+    eu_records = [
+        {"ticker": "EXA.PA", "title": "Exail Technologies SA", "country": "FRA"},
+        {"ticker": "CHG.L", "title": "Chemring Group PLC", "country": "GBR"},
+    ]
+    matcher = TickerMatcher(settings, sec_records=[], eu_records=eu_records)
+    m_exa = matcher.match("Exail Technologies SA")
+    assert m_exa is not None and m_exa.ticker == "EXA.PA" and m_exa.region == "EU"
+    assert detect_region_from_ticker("CHG.L") == "EU"
+    assert detect_region_from_ticker("OKLO") == "US"
+
+    # 3. UK GBp pence normalization in MarketFilter
+    norm_cur, norm_price, div = normalize_currency_and_price("GBp", 350.0)
+    assert norm_cur == "GBP" and norm_price == pytest.approx(3.50) and div == 100.0
+
+    fake_uk_info = {
+        "shortName": "Chemring Group PLC",
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense",
+        "currency": "GBp",
+        "marketCap": 900_000_000,  # £900M (~$1.14B < $2B)
+        "currentPrice": 350.0,     # 350p = £3.50
+        "fiftyTwoWeekLow": 310.0,  # 310p = £3.10 (+12.9% <= 20%)
+        "fiftyTwoWeekHigh": 450.0,
+        "targetMeanPrice": 440.0,  # 440p = £4.40
+        "recommendationKey": "buy",
+        "numberOfAnalystOpinions": 7,
+    }
+    mf = MarketFilter(
+        settings,
+        ticker_factory=lambda _s: types.SimpleNamespace(info=fake_uk_info, news=[], fast_info={}),
+    )
+    snap = mf.screen_ticker("CHG.L")
+    assert snap is not None
+    assert snap.region == "EU"
+    assert snap.currency == "GBP"
+    assert snap.current_price == pytest.approx(3.50)
+    assert snap.fifty_two_week_low == pytest.approx(3.10)
+    assert snap.analyst_target_mean == pytest.approx(4.40)
+
+

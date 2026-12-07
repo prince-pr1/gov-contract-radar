@@ -1,0 +1,79 @@
+{
+  "Nuclear & Clean Power": [
+    "OKLO",
+    "SMR",
+    "LEU",
+    "NNE",
+    "UEC",
+    "UUUU"
+  ],
+  "Space & Satellite": [
+    "RDW",
+    "BKSY",
+    "PL",
+    "LUNR",
+    "SPIR",
+    "ASTS",
+    "RKLB"
+  ],
+  "Defense & Autonomous Drones": [
+    "RCAT",
+    "AVAV",
+    "KTOS",
+    "BBAI",
+    "DPRO",
+    "VTSI",
+    "OPXS"
+  ],
+  "AI Power & Grid Storage": [
+    "EOSE",
+    "FLNC",
+    "IREN",
+    "STEM",
+    "AMPX",
+    "NVTS"
+  ],
+  "Quantum & Next-Gen Tech": [
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "SOUN",
+    "LASR"
+  ],
+  "Biotech & Federal Health": [
+    "EBS",
+    "SIGA",
+    "RXRX",
+    "CRSP"
+  ],
+  "EU Defense & Space": [
+    "HAG.DE",
+    "R3NK.DE",
+    "EXA.PA",
+    "OHB.DE",
+    "AVIO.MI",
+    "CHG.L",
+    "QQ.L",
+    "MILDEF.ST",
+    "OVZON.ST",
+    "CHRT.L"
+  ],
+  "EU Clean Energy & Grid": [
+    "NDX1.DE",
+    "S92.DE",
+    "ALFEN.AS",
+    "ITM.L",
+    "CWR.L",
+    "NEL.OL",
+    "SLR.MC"
+  ],
+  "EU Semis & Tech": [
+    "AIXA.DE",
+    "SOI.PA",
+    "JEN.DE",
+    "XFAB.PA",
+    "VLA.PA",
+    "EVT.DE",
+    "KIT.OL"
+  ]
+}

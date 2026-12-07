@@ -54,6 +54,8 @@ $wg("https://prince-pr1.github.io/gov-contract-radar/latest_signals.json", json,
 $wg("https://prince-pr1.github.io/gov-contract-radar/latest_signals.json", json, .widget_slots[2].ticker)$ [$wg("https://prince-pr1.github.io/gov-contract-radar/latest_signals.json", json, .widget_slots[2].sector)$] • $wg("https://prince-pr1.github.io/gov-contract-radar/latest_signals.json", json, .widget_slots[2].price)$ | Upside: $wg("https://prince-pr1.github.io/gov-contract-radar/latest_signals.json", json, .widget_slots[2].upside)$ | $wg("https://prince-pr1.github.io/gov-contract-radar/latest_signals.json", json, .widget_slots[2].score)$
 ```
 
+> **Tip (Tab 2 Rebound Gems in KWGT):** If Tab 1 has no new government contract picks on a given day, `.widget_slots` automatically falls back to your top **Tab 2 Rebound Gems** so your S25 widget is never blank! You can also point any KWGT text block explicitly at `.rebound_widget_slots[0]` through `.rebound_widget_slots[4]`.
+
 5. Set the widget's **Touch Action → Open Link** to your GitHub Pages dashboard URL:
    `https://prince-pr1.github.io/gov-contract-radar/`
 6. Save! Your S25 home screen now shows your daily small-cap contract winners, sector categories, contract % of market cap, and Gemini expected upside automatically.
