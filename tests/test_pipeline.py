@@ -668,3 +668,72 @@ def test_eu_ted_notice_parsing_eu_ticker_matching_and_gbp_pence_normalization(tm
     assert snap.analyst_target_mean == pytest.approx(4.40)
 
 
+def test_gemini_batch_rebound_analysis_single_api_call(tmp_path: Path) -> None:
+    from src.models import ReboundMetrics
+
+    settings = _make_settings(tmp_path, gemini_api_key="test-key")
+    batch_json = json.dumps(
+        {
+            "analyses": [
+                {
+                    "ticker": "AMPX",
+                    "verdict": "Strong Rebound Setup",
+                    "why_it_dipped": "Small-cap battery selloff.",
+                    "why_it_can_rebound": "Insider cash buy of $374K near lows.",
+                    "recent_news_and_filings": "Form 4 purchase filed.",
+                    "key_risks": "Cash burn and dilution risk.",
+                    "expected_upside_pct_low": 25.0,
+                    "expected_upside_pct_high": 60.0,
+                    "expected_timeframe": "6-12 months",
+                    "conviction_score": 8,
+                    "risk_level": "High",
+                    "widget_headline": "AMPX $374K insider buy 72% off highs",
+                },
+                {
+                    "ticker": "ITM.L",
+                    "verdict": "Speculative Watch",
+                    "why_it_dipped": "Hydrogen sector pullback.",
+                    "why_it_can_rebound": "Strong cash cushion in UK clean energy.",
+                    "recent_news_and_filings": "Monitored via EU watchlist.",
+                    "key_risks": "Order timing delays.",
+                    "expected_upside_pct_low": 15.0,
+                    "expected_upside_pct_high": 40.0,
+                    "expected_timeframe": "6-18 months",
+                    "conviction_score": 6,
+                    "risk_level": "High",
+                    "widget_headline": "ITM.L cash-backed EU hydrogen pullback",
+                },
+            ]
+        }
+    )
+    mock_client = MagicMock()
+    mock_client.interactions.create.return_value = types.SimpleNamespace(
+        output_text=batch_json, steps=[]
+    )
+    analyst = GeminiAnalyst(settings, client=mock_client)
+
+    m1 = ReboundMetrics(
+        ticker="AMPX", company_name="Amprius", theme="AI Power", sector="Industrials",
+        industry="Electrical Equipment", market_cap=250e6, current_price=2.10,
+        fifty_two_week_low=1.80, fifty_two_week_high=7.40, pct_below_52w_high=71.6,
+        pct_above_52w_low=16.7, rebound_score=65, region="US", currency="USD",
+    )
+    m2 = ReboundMetrics(
+        ticker="ITM.L", company_name="ITM Power", theme="EU Clean Energy", sector="Industrials",
+        industry="Specialty Industrial", market_cap=300e6, current_price=0.45,
+        fifty_two_week_low=0.38, fifty_two_week_high=1.50, pct_below_52w_high=70.0,
+        pct_above_52w_low=18.4, rebound_score=48, region="EU", currency="GBP",
+    )
+    items = [
+        (m1, SECCatalyst(ticker="AMPX", insider_buy_count=1, insider_buy_value_usd=374_000)),
+        (m2, SECCatalyst(ticker="ITM.L")),
+    ]
+
+    res = analyst.analyze_rebounds_batch(items)
+    assert mock_client.interactions.create.call_count == 1
+    assert mock_client.interactions.create.call_args.kwargs["generation_config"] == {"thinking_level": "low"}
+    assert res["AMPX"][2] is True and res["AMPX"][0].conviction_score == 8
+    assert res["ITM.L"][2] is True and res["ITM.L"][0].verdict == "Speculative Watch"
+
+
+

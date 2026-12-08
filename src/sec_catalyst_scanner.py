@@ -139,9 +139,9 @@ class SECCatalystScanner:
             limit=max_discovered,
         )
 
-        # 2. Market-wide Form 8-K filings with material agreements / federal contracts / regulatory wins
+        # 2. Market-wide Form 8-K filings with material definitive agreements
         self._query_efts(
-            query='"Item 1.01" OR "Entry into a Material Definitive Agreement" OR "contract award" OR "NRC" OR "FDA"',
+            query='"Entry into a Material Definitive Agreement"',
             forms="8-K",
             start_dt=start_dt.isoformat(),
             end_dt=end_dt.isoformat(),

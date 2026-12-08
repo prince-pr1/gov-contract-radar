@@ -14,6 +14,7 @@ from src.models import (
     GeminiAnalysisSchema,
     MarketSnapshot,
     ReboundAnalysisSchema,
+    ReboundBatchSchema,
     ReboundMetrics,
     SECCatalyst,
 )
@@ -111,6 +112,7 @@ class GeminiAnalyst:
             "model": self.settings.gemini_model,
             "input": prompt,
             "system_instruction": SYSTEM_INSTRUCTION,
+            "generation_config": {"thinking_level": "low"},
             "response_format": {
                 "type": "text",
                 "mime_type": "application/json",
@@ -285,6 +287,7 @@ class GeminiAnalyst:
             "model": self.settings.gemini_model,
             "input": prompt,
             "system_instruction": REBOUND_SYSTEM_INSTRUCTION,
+            "generation_config": {"thinking_level": "low"},
             "response_format": {
                 "type": "text",
                 "mime_type": "application/json",
@@ -328,6 +331,114 @@ class GeminiAnalyst:
             last_error,
         )
         return self._fallback_rebound_analysis(metrics, catalyst), [], False
+
+    def analyze_rebounds_batch(
+        self,
+        items: list[tuple[ReboundMetrics, SECCatalyst]],
+    ) -> dict[str, tuple[ReboundAnalysisSchema, list[dict[str, str]], bool]]:
+        """Analyzes all Tab 2 Rebound Gems in ONE single Gemini API call (eliminates Free Tier 429 RPM errors)."""
+        if not items:
+            return {}
+
+        if not self.is_enabled:
+            return {
+                m.ticker: (self._fallback_rebound_analysis(m, c), [], False)
+                for m, c in items
+            }
+
+        sections: list[str] = []
+        for idx, (m, c) in enumerate(items, start=1):
+            sec_tags = ", ".join(c.summary_tags) or "Thematic Watchlist"
+            rsi_str = f"{m.rsi_14:.1f}" if m.rsi_14 is not None else "N/A"
+            cash_str = f"{m.total_cash / 1e6:.1f}M" if m.total_cash is not None else "N/A"
+            debt_str = f"{m.total_debt / 1e6:.1f}M" if m.total_debt is not None else "N/A"
+            target_str = (
+                f"{m.analyst_target_mean:.2f} ({m.analyst_upside_pct:+.1f}%, {m.recommendation_key})"
+                if m.analyst_target_mean is not None and m.analyst_upside_pct is not None
+                else m.recommendation_key
+            )
+            news_str = "; ".join(h.title for h in m.recent_news[:3]) or "None"
+            sections.append(
+                f"{idx}. {m.ticker} ({m.company_name}) | Region: {m.region} | Theme: {m.theme} | "
+                f"Sector: {m.sector}/{m.industry} | Currency: {m.currency}\n"
+                f"   Price: {m.current_price:.2f} (-{m.pct_below_52w_high:.1f}% off 52W high {m.fifty_two_week_high:.2f}) | "
+                f"Mcap: {m.market_cap / 1e6:.1f}M | RSI-14: {rsi_str} | Score: {m.rebound_score}/100\n"
+                f"   Cash/Debt: {cash_str} / {debt_str} (Healthy={m.balance_sheet_healthy}) | WS Target: {target_str}\n"
+                f"   SEC Catalysts: {sec_tags}\n"
+                f"   Headlines: {news_str}"
+            )
+
+        prompt = (
+            f"Analyze ALL {len(items)} pulled-back US & European stocks below in one JSON response. "
+            f"Return an entry in `analyses` for EVERY ticker (matching the exact ticker string), "
+            f"ranking their relative `conviction_score` (1-10) consistently and separating Strong Rebound Setups "
+            f"from Potential Value Traps:\n\n" + "\n\n".join(sections)
+        )
+
+        base_kwargs: dict[str, Any] = {
+            "model": self.settings.gemini_model,
+            "input": prompt,
+            "system_instruction": REBOUND_SYSTEM_INSTRUCTION,
+            "generation_config": {"thinking_level": "low"},
+            "response_format": {
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": ReboundBatchSchema.model_json_schema(),
+            },
+        }
+
+        attempts: list[dict[str, Any]] = []
+        if self._can_use_search_grounding():
+            attempts.append({**base_kwargs, "tools": [{"type": "google_search"}]})
+        attempts.append(base_kwargs)
+
+        self._pace_request()
+        parsed_by_ticker: dict[str, ReboundAnalysisSchema] = {}
+        citations: list[dict[str, str]] = []
+        last_error: Exception | None = None
+
+        for idx, kwargs in enumerate(attempts):
+            try:
+                interaction = self._client.interactions.create(**kwargs)
+                output_text = getattr(interaction, "output_text", None) or ""
+                if not output_text:
+                    raise ValueError("Empty output_text returned from Gemini batch call.")
+                batch = ReboundBatchSchema.model_validate_json(_clean_json_text(output_text))
+                citations = _extract_citations(interaction)
+                for item in batch.analyses:
+                    key = item.ticker.upper().strip()
+                    parsed_by_ticker[key] = ReboundAnalysisSchema.model_validate(
+                        item.model_dump(exclude={"ticker"})
+                    )
+                logger.info(
+                    "Gemini batch rebound analysis succeeded for %d/%d stocks in 1 API call.",
+                    len(parsed_by_ticker),
+                    len(items),
+                )
+                break
+            except Exception as exc:
+                last_error = exc
+                if idx == 0 and len(attempts) > 1:
+                    self._search_grounding_disabled = True
+                    logger.info(
+                        "Gemini Search grounding unavailable on batch call (%s); retrying standard Gemini...",
+                        exc,
+                    )
+                    continue
+
+        if not parsed_by_ticker and last_error is not None:
+            logger.warning(
+                "Gemini batch rebound analysis failed (%s); falling back to deterministic summaries.",
+                last_error,
+            )
+
+        results: dict[str, tuple[ReboundAnalysisSchema, list[dict[str, str]], bool]] = {}
+        for m, c in items:
+            if m.ticker in parsed_by_ticker:
+                results[m.ticker] = (parsed_by_ticker[m.ticker], citations, True)
+            else:
+                results[m.ticker] = (self._fallback_rebound_analysis(m, c), [], False)
+        return results
 
     @staticmethod
     def _build_rebound_prompt(metrics: ReboundMetrics, catalyst: SECCatalyst) -> str:

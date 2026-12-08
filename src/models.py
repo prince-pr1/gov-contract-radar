@@ -212,6 +212,20 @@ class ReboundAnalysisSchema(BaseModel):
     )
 
 
+class ReboundBatchItem(ReboundAnalysisSchema):
+    """Single ticker entry inside a batched Gemini rebound analysis response."""
+
+    ticker: str = Field(description="Exact stock ticker symbol from the input list.")
+
+
+class ReboundBatchSchema(BaseModel):
+    """Batched structured output for analyzing all Tab 2 rebound picks in a single API call."""
+
+    analyses: list[ReboundBatchItem] = Field(
+        description="One analysis entry per input ticker, matching each ticker exactly."
+    )
+
+
 @dataclass
 class ReboundSignal:
     run_date: str

@@ -90,9 +90,11 @@ def _run_rebound_scan(
     top_scored.sort(key=lambda pair: (pair[0].rebound_score, pair[0].analyst_upside_pct or 0.0), reverse=True)
 
     rebound_signals: list[ReboundSignal] = []
+    batch_analyses = analyst.analyze_rebounds_batch(top_scored)
     for metrics, catalyst in top_scored:
         logger.info(
-            "TAB 2 REBOUND GEM: %s (%s) | Theme: %s | Score: %d/100 | -%.1f%% off high | SEC: %s",
+            "TAB 2 [%s] REBOUND GEM: %s (%s) | Theme: %s | Score: %d/100 | -%.1f%% off high | SEC: %s",
+            metrics.region,
             metrics.ticker,
             metrics.company_name,
             metrics.theme,
@@ -100,7 +102,7 @@ def _run_rebound_scan(
             metrics.pct_below_52w_high,
             ", ".join(catalyst.summary_tags) or "Watchlist",
         )
-        analysis, citations, gemini_used = analyst.analyze_rebound(metrics, catalyst)
+        analysis, citations, gemini_used = batch_analyses[metrics.ticker]
         sig = ReboundSignal(
             run_date=run_date,
             metrics=metrics,
