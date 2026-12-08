@@ -35,7 +35,7 @@ class Settings:
     # Screening criteria
     max_market_cap: float = float(os.getenv("MAX_MARKET_CAP", "2000000000"))  # $2B
     max_pct_above_52w_low: float = float(os.getenv("MAX_PCT_ABOVE_52W_LOW", "20.0"))  # 20%
-    lookback_days: int = int(os.getenv("LOOKBACK_DAYS", "3"))
+    lookback_days: int = int(os.getenv("LOOKBACK_DAYS", "5"))
     min_award_amount: float = float(os.getenv("MIN_AWARD_AMOUNT", "500000"))
     max_api_pages: int = int(os.getenv("MAX_API_PAGES", "10"))
     api_page_limit: int = int(os.getenv("API_PAGE_LIMIT", "100"))
@@ -51,8 +51,10 @@ class Settings:
     # Gemini API
     gemini_api_key: str = os.getenv("GEMINI_API_KEY", "").strip()
     gemini_model: str = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
+    # Default false so Gemini Free Tier runs fast without 429 Search grounding retries.
+    # Paid-tier users can set ENABLE_GOOGLE_SEARCH_GROUNDING=true.
     enable_google_search_grounding: bool = (
-        os.getenv("ENABLE_GOOGLE_SEARCH_GROUNDING", "true").lower() in {"1", "true", "yes"}
+        os.getenv("ENABLE_GOOGLE_SEARCH_GROUNDING", "false").lower() in {"1", "true", "yes"}
     )
 
     # External endpoints & headers
@@ -62,7 +64,7 @@ class Settings:
     enable_eu_ted: bool = os.getenv("ENABLE_EU_TED", "true").lower() in {"1", "true", "yes"}
     sec_tickers_url: str = "https://www.sec.gov/files/company_tickers.json"
     sec_user_agent: str = os.getenv(
-        "SEC_USER_AGENT", "GovContractScanner/1.0 (contact@example.com)"
+        "SEC_USER_AGENT", "GovContractRadar Research contact@govcontractradar.org"
     )
     pdf_feed_urls: list[str] = field(default_factory=lambda: _parse_csv_env("PDF_FEED_URLS"))
     github_pages_url: str = os.getenv("GITHUB_PAGES_URL", "").strip().rstrip("/")

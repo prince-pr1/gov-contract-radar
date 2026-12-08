@@ -33,7 +33,11 @@ from src.ticker_matcher import TickerMatcher, normalize_company_name
 from src.usaspending_client import USASpendingClient
 
 
-def _make_settings(tmp_path: Path, gemini_api_key: str = "") -> Settings:
+def _make_settings(
+    tmp_path: Path,
+    gemini_api_key: str = "",
+    enable_google_search_grounding: bool = False,
+) -> Settings:
     settings = Settings(
         base_dir=tmp_path,
         data_dir=tmp_path / "data",
@@ -46,6 +50,7 @@ def _make_settings(tmp_path: Path, gemini_api_key: str = "") -> Settings:
         docs_dir=tmp_path / "docs",
         gemini_api_key=gemini_api_key,
         gemini_model="gemini-4-hydrogen",
+        enable_google_search_grounding=enable_google_search_grounding,
     )
     settings.ensure_directories()
     return settings
@@ -259,7 +264,9 @@ def test_sqlite_deduplication_and_signal_history(tmp_path: Path) -> None:
 
 
 def test_gemini_analyst_structured_output_and_report_generation(tmp_path: Path) -> None:
-    settings = _make_settings(tmp_path, gemini_api_key="test-key")
+    settings = _make_settings(
+        tmp_path, gemini_api_key="test-key", enable_google_search_grounding=True
+    )
     db = ScannerDatabase(settings.db_path)
 
     mock_json = json.dumps(
@@ -375,7 +382,9 @@ def test_gemini_analyst_structured_output_and_report_generation(tmp_path: Path) 
 
 
 def test_gemini_analyst_free_tier_retries_without_google_search(tmp_path: Path) -> None:
-    settings = _make_settings(tmp_path, gemini_api_key="free-tier-key")
+    settings = _make_settings(
+        tmp_path, gemini_api_key="test-key", enable_google_search_grounding=True
+    )
     mock_json = json.dumps(
         {
             "recent_news_summary": "Analyzed using yfinance news headlines on Gemini Free Tier.",
@@ -416,6 +425,7 @@ def test_gemini_analyst_free_tier_retries_without_google_search(tmp_path: Path) 
     assert gemini_used is True
     assert citations == []
     assert analysis.conviction_score == 7
+    assert analyst._search_grounding_disabled is True
     assert mock_client.interactions.create.call_count == 2
     assert "tools" in mock_client.interactions.create.call_args_list[0].kwargs
     assert "tools" not in mock_client.interactions.create.call_args_list[1].kwargs

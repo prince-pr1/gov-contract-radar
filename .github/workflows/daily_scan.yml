@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "Days to look back on USAspending.gov (default: 3)"
+        description: "Days to look back on USAspending.gov & EU TED (default: 5)"
         required: false
-        default: "3"
+        default: "5"
 
 permissions:
   contents: write
@@ -17,6 +17,7 @@ permissions:
 jobs:
   daily-scan:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -37,11 +38,12 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
-          LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '3' }}
+          ENABLE_GOOGLE_SEARCH_GROUNDING: ${{ vars.ENABLE_GOOGLE_SEARCH_GROUNDING || 'false' }}
+          LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '5' }}
           MAX_MARKET_CAP: ${{ vars.MAX_MARKET_CAP || '2000000000' }}
           MAX_PCT_ABOVE_52W_LOW: ${{ vars.MAX_PCT_ABOVE_52W_LOW || '20.0' }}
           MIN_AWARD_AMOUNT: ${{ vars.MIN_AWARD_AMOUNT || '500000' }}
-          SEC_USER_AGENT: "GovContractScanner/1.0 (${{ github.repository_owner }}@users.noreply.github.com)"
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'GovContractRadar Research prince.radar@gmail.com' }}
         run: |
           python main.py
 
@@ -49,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/gov_contracts.db reports/ docs/
+          git add data/gov_contracts.db data/sec_company_tickers.json reports/ docs/
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else

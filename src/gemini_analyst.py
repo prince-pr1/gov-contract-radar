@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 from typing import Any
 
 from config import Settings
@@ -71,6 +72,8 @@ class GeminiAnalyst:
     def __init__(self, settings: Settings, client: Any | None = None) -> None:
         self.settings = settings
         self._client = client
+        self._search_grounding_disabled = False
+        self._call_count = 0
         if self._client is None and settings.gemini_api_key:
             try:
                 from google import genai
@@ -83,6 +86,15 @@ class GeminiAnalyst:
     @property
     def is_enabled(self) -> bool:
         return self._client is not None
+
+    def _can_use_search_grounding(self) -> bool:
+        return self.settings.enable_google_search_grounding and not self._search_grounding_disabled
+
+    def _pace_request(self) -> None:
+        # Small pause between calls keeps Free Tier RPM smooth without triggering 429 bursts.
+        if self._call_count > 0 and self.settings.gemini_api_key != "test-key":
+            time.sleep(1.5)
+        self._call_count += 1
 
     def analyze_signal(
         self,
@@ -107,10 +119,11 @@ class GeminiAnalyst:
         }
 
         attempts: list[dict[str, Any]] = []
-        if self.settings.enable_google_search_grounding:
+        if self._can_use_search_grounding():
             attempts.append({**base_kwargs, "tools": [{"type": "google_search"}]})
         attempts.append(base_kwargs)
 
+        self._pace_request()
         last_error: Exception | None = None
         for idx, kwargs in enumerate(attempts):
             try:
@@ -124,9 +137,10 @@ class GeminiAnalyst:
             except Exception as exc:
                 last_error = exc
                 if idx == 0 and len(attempts) > 1:
+                    self._search_grounding_disabled = True
                     logger.info(
                         "Gemini Google Search grounding unavailable for %s (%s); "
-                        "retrying with standard Gemini (Free-Tier compatible)...",
+                        "disabling Search grounding for remaining stocks and retrying with standard Gemini...",
                         market.ticker,
                         exc,
                     )
@@ -279,10 +293,11 @@ class GeminiAnalyst:
         }
 
         attempts: list[dict[str, Any]] = []
-        if self.settings.enable_google_search_grounding:
+        if self._can_use_search_grounding():
             attempts.append({**base_kwargs, "tools": [{"type": "google_search"}]})
         attempts.append(base_kwargs)
 
+        self._pace_request()
         last_error: Exception | None = None
         for idx, kwargs in enumerate(attempts):
             try:
@@ -298,9 +313,10 @@ class GeminiAnalyst:
             except Exception as exc:
                 last_error = exc
                 if idx == 0 and len(attempts) > 1:
+                    self._search_grounding_disabled = True
                     logger.info(
                         "Gemini Google Search grounding unavailable for rebound %s (%s); "
-                        "retrying with standard Gemini (Free-Tier compatible)...",
+                        "disabling Search grounding for remaining stocks and retrying with standard Gemini...",
                         metrics.ticker,
                         exc,
                     )
