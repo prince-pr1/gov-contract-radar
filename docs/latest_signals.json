@@ -1,15 +1,15 @@
 {
   "app_name": "GovContract & Rebound Radar",
-  "updated_at": "2026-12-11T06:07:31.562899+00:00",
-  "run_date": "2026-12-11",
+  "updated_at": "2026-12-12T06:02:28.412528+00:00",
+  "run_date": "2026-12-12",
   "gemini_model": "gemini-4-hydrogen",
   "disclaimer": "Informational research only. Not financial advice.",
   "summary": {
-    "fetched_awards": 317,
-    "new_awards": 39,
+    "fetched_awards": 435,
+    "new_awards": 118,
     "today_count": 0,
     "recent_count": 0,
-    "rebound_count": 19,
+    "rebound_count": 20,
     "rebound_scanned": 149,
     "sectors": [],
     "themes": [
@@ -21,152 +21,267 @@
       "SEC 8-K Filings",
       "Space & Satellite"
     ],
-    "top_ticker": "AMPX",
-    "top_headline": "AMPX -69% off high \u2022 Insider Buy x1"
+    "top_ticker": "UEC",
+    "top_headline": "UEC: 3x Insider Buys & Fortress Balance Sheet at RSI 33"
   },
   "widget_slots": [
     {
       "rank": 1,
       "region": "US",
-      "ticker": "AMPX",
-      "sector": "AI Power & Grid Storage",
-      "price": "$7.48",
-      "above_low": "-69% off 52W high",
-      "contract": "Form 4 Insider Buys x1 ($374K)",
-      "upside": "+78% to +180%",
-      "score": "6/10",
+      "ticker": "UEC",
+      "sector": "Nuclear & Clean Power",
+      "price": "$5.16",
+      "above_low": "-75% off 52W high",
+      "contract": "Form 4 Insider Buys x3 ($252K)",
+      "upside": "+60% to +140%",
+      "score": "9/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "AMPX -69% off high \u2022 Insider Buy x1"
+      "headline": "UEC: 3x Insider Buys & Fortress Balance Sheet at RSI 33"
     },
     {
       "rank": 2,
       "region": "US",
-      "ticker": "UEC",
-      "sector": "Nuclear & Clean Power",
-      "price": "$5.05",
-      "above_low": "-75% off 52W high",
-      "contract": "SEC 8-K Items 2.02,7.01,9.01",
-      "upside": "+103% to +238%",
-      "score": "6/10",
+      "ticker": "AMPX",
+      "sector": "AI Power & Grid Storage",
+      "price": "$7.27",
+      "above_low": "-70% off 52W high",
+      "contract": "Form 4 Insider Buys x1 ($374K)",
+      "upside": "+45% to +110%",
+      "score": "7/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "UEC -75% off high \u2022 WS +207% target"
+      "headline": "AMPX: $374K Insider Buy & Domestic Battery Supply Deal"
     },
     {
       "rank": 3,
       "region": "US",
-      "ticker": "CYPH",
+      "ticker": "MGNX",
       "sector": "SEC 8-K Filings",
-      "price": "$1.18",
-      "above_low": "-72% off 52W high",
-      "contract": "SEC 8-K Items 1.01,7.01,9.01",
-      "upside": "+2069% to +4758%",
-      "score": "6/10",
-      "verdict": "Strong Rebound Setup",
-      "headline": "CYPH -72% off high \u2022 WS +4137% target"
+      "price": "$2.06",
+      "above_low": "-59% off 52W high",
+      "contract": "SEC 8-K Items 1.01",
+      "upside": "+30% to +100%",
+      "score": "5/10",
+      "verdict": "Speculative Watch",
+      "headline": "MGNX: Trading Below Net Cash ($288M) After Q3 Miss"
     },
     {
       "rank": 4,
       "region": "US",
-      "ticker": "NNE",
+      "ticker": "LEU",
       "sector": "Nuclear & Clean Power",
-      "price": "$7.01",
-      "above_low": "-82% off 52W high",
-      "contract": "SEC 8-K Items 2.02,9.01",
-      "upside": "+195% to +449%",
-      "score": "6/10",
-      "verdict": "Speculative Watch",
-      "headline": "NNE -82% off high \u2022 WS +390% target"
+      "price": "$70.94",
+      "above_low": "-80% off 52W high",
+      "contract": "SEC 8-K Items 7.01,9.01",
+      "upside": "+50% to +120%",
+      "score": "8/10",
+      "verdict": "Strong Rebound Setup",
+      "headline": "LEU: Oversold HALEU Leader With $2.2B Cash Cushion"
     },
     {
       "rank": 5,
       "region": "US",
-      "ticker": "MGNX",
+      "ticker": "AMPY",
       "sector": "SEC 8-K Filings",
-      "price": "$1.95",
-      "above_low": "-62% off 52W high",
-      "contract": "SEC 8-K Items 1.01",
-      "upside": "+130% to +298%",
+      "price": "$3.16",
+      "above_low": "-54% off 52W high",
+      "contract": "SEC 8-K Items 1.01,2.03,9.01",
+      "upside": "+30% to +80%",
       "score": "6/10",
       "verdict": "Speculative Watch",
-      "headline": "MGNX -62% off high \u2022 WS +259% target"
+      "headline": "AMPY: Debt-Free Pivot & Oversold RSI 34.3 in Upstream"
     }
   ],
   "rebound_widget_slots": [
     {
       "rank": 1,
       "region": "US",
-      "ticker": "AMPX",
-      "sector": "AI Power & Grid Storage",
-      "price": "$7.48",
-      "above_low": "-69% off 52W high",
-      "contract": "Form 4 Insider Buys x1 ($374K)",
-      "upside": "+78% to +180%",
-      "score": "6/10",
+      "ticker": "UEC",
+      "sector": "Nuclear & Clean Power",
+      "price": "$5.16",
+      "above_low": "-75% off 52W high",
+      "contract": "Form 4 Insider Buys x3 ($252K)",
+      "upside": "+60% to +140%",
+      "score": "9/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "AMPX -69% off high \u2022 Insider Buy x1"
+      "headline": "UEC: 3x Insider Buys & Fortress Balance Sheet at RSI 33"
     },
     {
       "rank": 2,
       "region": "US",
-      "ticker": "UEC",
-      "sector": "Nuclear & Clean Power",
-      "price": "$5.05",
-      "above_low": "-75% off 52W high",
-      "contract": "SEC 8-K Items 2.02,7.01,9.01",
-      "upside": "+103% to +238%",
-      "score": "6/10",
+      "ticker": "AMPX",
+      "sector": "AI Power & Grid Storage",
+      "price": "$7.27",
+      "above_low": "-70% off 52W high",
+      "contract": "Form 4 Insider Buys x1 ($374K)",
+      "upside": "+45% to +110%",
+      "score": "7/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "UEC -75% off high \u2022 WS +207% target"
+      "headline": "AMPX: $374K Insider Buy & Domestic Battery Supply Deal"
     },
     {
       "rank": 3,
       "region": "US",
-      "ticker": "CYPH",
+      "ticker": "MGNX",
       "sector": "SEC 8-K Filings",
-      "price": "$1.18",
-      "above_low": "-72% off 52W high",
-      "contract": "SEC 8-K Items 1.01,7.01,9.01",
-      "upside": "+2069% to +4758%",
-      "score": "6/10",
-      "verdict": "Strong Rebound Setup",
-      "headline": "CYPH -72% off high \u2022 WS +4137% target"
+      "price": "$2.06",
+      "above_low": "-59% off 52W high",
+      "contract": "SEC 8-K Items 1.01",
+      "upside": "+30% to +100%",
+      "score": "5/10",
+      "verdict": "Speculative Watch",
+      "headline": "MGNX: Trading Below Net Cash ($288M) After Q3 Miss"
     },
     {
       "rank": 4,
       "region": "US",
-      "ticker": "NNE",
+      "ticker": "LEU",
       "sector": "Nuclear & Clean Power",
-      "price": "$7.01",
-      "above_low": "-82% off 52W high",
-      "contract": "SEC 8-K Items 2.02,9.01",
-      "upside": "+195% to +449%",
-      "score": "6/10",
-      "verdict": "Speculative Watch",
-      "headline": "NNE -82% off high \u2022 WS +390% target"
+      "price": "$70.94",
+      "above_low": "-80% off 52W high",
+      "contract": "SEC 8-K Items 7.01,9.01",
+      "upside": "+50% to +120%",
+      "score": "8/10",
+      "verdict": "Strong Rebound Setup",
+      "headline": "LEU: Oversold HALEU Leader With $2.2B Cash Cushion"
     },
     {
       "rank": 5,
       "region": "US",
-      "ticker": "MGNX",
+      "ticker": "AMPY",
       "sector": "SEC 8-K Filings",
-      "price": "$1.95",
-      "above_low": "-62% off 52W high",
-      "contract": "SEC 8-K Items 1.01",
-      "upside": "+130% to +298%",
+      "price": "$3.16",
+      "above_low": "-54% off 52W high",
+      "contract": "SEC 8-K Items 1.01,2.03,9.01",
+      "upside": "+30% to +80%",
       "score": "6/10",
       "verdict": "Speculative Watch",
-      "headline": "MGNX -62% off high \u2022 WS +259% target"
+      "headline": "AMPY: Debt-Free Pivot & Oversold RSI 34.3 in Upstream"
     }
   ],
   "today_signals": [],
   "recent_signals": [],
   "rebound_signals": [
     {
+      "id": "REBOUND-UEC",
+      "signal_type": "rebound",
+      "region": "US",
+      "currency": "USD",
+      "run_date": "2026-12-12",
+      "ticker": "UEC",
+      "company_name": "Uranium Energy Corp.",
+      "theme": "Nuclear & Clean Power",
+      "category": {
+        "sector": "Energy",
+        "industry": "Uranium"
+      },
+      "price": 5.16,
+      "fifty_two_week_low": 4.92,
+      "fifty_two_week_high": 20.34,
+      "pct_below_52w_high": 74.6,
+      "pct_above_52w_low": 4.9,
+      "market_cap_m": 2557.6,
+      "technicals": {
+        "rsi_14": 33.3,
+        "volume_ratio_20d": 1.74,
+        "is_green_reversal": true,
+        "rebound_score": 92,
+        "score_breakdown": {
+          "insider_buying": 25,
+          "sec_filings": 12,
+          "pullback_technicals": 25,
+          "analyst_upside": 18,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 434.7,
+        "total_debt_m": 2.5,
+        "cash_to_debt_ratio": 173.18,
+        "revenue_growth_pct": null,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [
+          "Form 4 Insider Buys x3 ($252K)",
+          "SEC 8-K Items 2.02,7.01,9.01"
+        ],
+        "insider_buy_count": 3,
+        "insider_buy_value_usd": 252255.0,
+        "insider_names": [
+          "Melbye Scott",
+          "Man Josephine",
+          "Adnani Amir"
+        ],
+        "recent_8k_count": 2,
+        "recent_8k_items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "2026-12-11",
+        "filing_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039488/rdgdoc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039461/rdgdoc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039456/rdgdoc.xml"
+        ]
+      },
+      "analyst": {
+        "target_mean": 14.75,
+        "analyst_upside_pct": 185.9,
+        "recommendation": "buy",
+        "analyst_count": 11
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Strong Rebound Setup",
+        "conviction_score": 9,
+        "risk_level": "High",
+        "expected_upside_range": "+60% to +140%",
+        "expected_upside_low": 60.0,
+        "expected_upside_high": 140.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "UEC: 3x Insider Buys & Fortress Balance Sheet at RSI 33",
+        "why_it_dipped": "UEC pulled back 74.6% from its 52-week high amid broader uranium sector consolidation and softer near-term sentiment following comments from peers on AI power demand timelines.",
+        "why_it_can_rebound": "Three Form 4 insider buys totaling $252K signal strong management conviction at oversold levels (RSI 33.3). With $434.7M in cash against just $2.5M in debt, UEC is well-capitalized for its production ramp-up and utility contracting cycle.",
+        "recent_news_and_filings": "Recent SEC 8-K filings (Items 2.02, 7.01, 9.01) cover Q1 earnings and production ramp-up updates, alongside 3x Form 4 insider purchases. Wall Street maintains a Buy rating with a $14.75 average target (+185.9%).",
+        "key_risks": "Uranium spot price volatility, potential delays in domestic production ramp-up, and broader nuclear sentiment shifts.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "UEC Q1 Earnings Call Centers on Production Ramp-Up & Contracts",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/uec-q1-earnings-call-centers-145300831.html",
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "Cameco Is Down 33% in a Year. AI Isn\u2019t \u201ca Load-Bearing Assumption,\u201d Says Its CEO. Time to Load Up?",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/cameco-is-down-33-in-a-year-ai-isnt-a-load-bearing-assumption-says-its-ceo-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-m8m5w8hc",
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "Uranium Energy (UEC) Q1 2027 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "link": "https://www.fool.com/earnings/call-transcripts/2026/12/11/uranium-energy-uec-q1-2027-earnings-call-transcript/",
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "Uranium Energy (UEC) Plunges 16%. These Figures Spooked Investors",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/uranium-energy-uec-plunges-16-025153840.html",
+          "published_at": "2026-12-11"
+        }
+      ]
+    },
+    {
       "id": "REBOUND-AMPX",
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-11",
+      "run_date": "2026-12-12",
       "ticker": "AMPX",
       "company_name": "Amprius Technologies, Inc.",
       "theme": "AI Power & Grid Storage",
@@ -174,15 +289,15 @@
         "sector": "Industrials",
         "industry": "Electrical Equipment & Parts"
       },
-      "price": 7.48,
+      "price": 7.27,
       "fifty_two_week_low": 5.15,
       "fifty_two_week_high": 24.23,
-      "pct_below_52w_high": 69.1,
-      "pct_above_52w_low": 45.2,
-      "market_cap_m": 1096.9,
+      "pct_below_52w_high": 70.0,
+      "pct_above_52w_low": 41.1,
+      "market_cap_m": 1066.1,
       "technicals": {
-        "rsi_14": 50.8,
-        "volume_ratio_20d": 0.84,
+        "rsi_14": 49.0,
+        "volume_ratio_20d": 0.71,
         "is_green_reversal": false,
         "rebound_score": 65,
         "score_breakdown": {
@@ -213,31 +328,31 @@
         "recent_8k_count": 0,
         "recent_8k_items": [],
         "recent_13d_13g_count": 0,
-        "latest_filing_date": "2026-12-07",
+        "latest_filing_date": "2026-12-11",
         "filing_urls": [
           "https://www.sec.gov/Archives/edgar/data/1899287/000104543426000011/wk-form4_1796689300.xml"
         ]
       },
       "analyst": {
         "target_mean": 19.2,
-        "analyst_upside_pct": 156.7,
+        "analyst_upside_pct": 164.1,
         "recommendation": "strong_buy",
         "analyst_count": 10
       },
       "gemini": {
-        "powered_by_gemini": false,
+        "powered_by_gemini": true,
         "verdict": "Strong Rebound Setup",
-        "conviction_score": 6,
+        "conviction_score": 7,
         "risk_level": "High",
-        "expected_upside_range": "+78% to +180%",
-        "expected_upside_low": 78.3,
-        "expected_upside_high": 180.2,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "AMPX -69% off high \u2022 Insider Buy x1",
-        "why_it_dipped": "AMPX is down 69.1% from its 52-week high ($24.23) in the AI Power & Grid Storage theme with RSI-14 at 50.8.",
-        "why_it_can_rebound": "Scores 65/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. SEC EDGAR flags: Form 4 Insider Buys x1 ($374K).",
-        "recent_news_and_filings": "SEC EDGAR flags: Form 4 Insider Buys x1 ($374K). Latest headlines: Amprius Stock Has The Bull Case Changed After Domestic Battery Supply Deal; Here is Why Billionaires are Piling on Amprius Technologies (AMPX)",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
+        "expected_upside_range": "+45% to +110%",
+        "expected_upside_low": 45.0,
+        "expected_upside_high": 110.0,
+        "expected_timeframe": "6-15 months",
+        "widget_headline": "AMPX: $374K Insider Buy & Domestic Battery Supply Deal",
+        "why_it_dipped": "AMPX is down 70.0% from its 52-week high following profit-taking after an earlier 87% rally and broader small-cap clean-tech volatility.",
+        "why_it_can_rebound": "A $374K Form 4 insider buy and a new domestic battery supply deal validate commercial traction for its high-energy-density silicon anode batteries. With $60.7M in cash and minimal debt ($7.1M), liquidity is solid.",
+        "recent_news_and_filings": "Recent Form 4 filing shows a $374K insider purchase, alongside news of a domestic battery supply deal and institutional interest. Wall Street rates it a Strong Buy with a $19.20 target (+164.1%).",
+        "key_risks": "Manufacturing scale-up execution, customer concentration, and potential future equity dilution if cash burn accelerates.",
         "citations": []
       },
       "recent_news": [
@@ -268,111 +383,1019 @@
       ]
     },
     {
-      "id": "REBOUND-UEC",
+      "id": "REBOUND-MGNX",
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-11",
-      "ticker": "UEC",
-      "company_name": "Uranium Energy Corp.",
-      "theme": "Nuclear & Clean Power",
+      "run_date": "2026-12-12",
+      "ticker": "MGNX",
+      "company_name": "MacroGenics, Inc.",
+      "theme": "SEC 8-K Filings",
       "category": {
-        "sector": "Energy",
-        "industry": "Uranium"
+        "sector": "Healthcare",
+        "industry": "Biotechnology"
       },
-      "price": 5.05,
-      "fifty_two_week_low": 4.92,
-      "fifty_two_week_high": 20.34,
-      "pct_below_52w_high": 75.2,
-      "pct_above_52w_low": 2.6,
-      "market_cap_m": 2502.7,
+      "price": 2.06,
+      "fifty_two_week_low": 1.32,
+      "fifty_two_week_high": 5.08,
+      "pct_below_52w_high": 59.4,
+      "pct_above_52w_low": 56.1,
+      "market_cap_m": 131.7,
       "technicals": {
-        "rsi_14": 31.3,
-        "volume_ratio_20d": 2.6,
-        "is_green_reversal": false,
-        "rebound_score": 64,
+        "rsi_14": 41.8,
+        "volume_ratio_20d": 1.92,
+        "is_green_reversal": true,
+        "rebound_score": 63,
         "score_breakdown": {
           "insider_buying": 0,
           "sec_filings": 12,
-          "pullback_technicals": 22,
+          "pullback_technicals": 21,
           "analyst_upside": 18,
           "balance_sheet": 12
         }
       },
       "fundamentals": {
-        "total_cash_m": 495.5,
-        "total_debt_m": 2.9,
-        "cash_to_debt_ratio": 168.12,
-        "revenue_growth_pct": null,
+        "total_cash_m": 287.7,
+        "total_debt_m": 34.9,
+        "cash_to_debt_ratio": 8.25,
+        "revenue_growth_pct": -64.8,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "sec_8k",
+        "tags": [
+          "SEC 8-K Items 1.01"
+        ],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 1,
+        "recent_8k_items": [
+          "1.01"
+        ],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "2026-12-04",
+        "filing_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1125345/000112534526000079/0001125345-26-000079-index.htm"
+        ]
+      },
+      "analyst": {
+        "target_mean": 7.0,
+        "analyst_upside_pct": 239.8,
+        "recommendation": "buy",
+        "analyst_count": 3
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 5,
+        "risk_level": "Very High",
+        "expected_upside_range": "+30% to +100%",
+        "expected_upside_low": 30.0,
+        "expected_upside_high": 100.0,
+        "expected_timeframe": "9-18 months",
+        "widget_headline": "MGNX: Trading Below Net Cash ($288M) After Q3 Miss",
+        "why_it_dipped": "MGNX dropped 59.4% from its high after reporting a Q3 loss and missing revenue estimates, triggering biotech investor capitulation.",
+        "why_it_can_rebound": "MacroGenics trades at a $131.7M market cap despite holding $287.7M in cash against $34.9M in debt, offering significant net-cash downside protection. An 8-K Item 1.01 material agreement suggests potential partnership or pipeline catalysts.",
+        "recent_news_and_filings": "Filed SEC 8-K (Item 1.01) following Q3 earnings miss. Wall Street maintains a Buy rating with a $7.00 target (+239.8%).",
+        "key_risks": "Ongoing clinical trial failures, high cash burn eroding the net-cash cushion, and lack of near-term commercial catalysts.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "MacroGenics (MGNX) Reports Q3 Loss, Lags Revenue Estimates",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/healthcare/articles/macrogenics-mgnx-reports-q3-loss-212503250.html",
+          "published_at": "2026-11-12"
+        },
+        {
+          "title": "MacroGenics: Q3 Earnings Snapshot",
+          "publisher": "Associated Press",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/macrogenics-q3-earnings-snapshot-211659351.html",
+          "published_at": "2026-11-12"
+        },
+        {
+          "title": "ResMed (RMD) Beats Q1 Earnings and Revenue Estimates",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/resmed-rmd-beats-q1-earnings-203505685.html",
+          "published_at": "2026-10-29"
+        },
+        {
+          "title": "Is MacroGenics (MGNX) Stock Outpacing Its Medical Peers This Year?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/macrogenics-mgnx-stock-outpacing-medical-124004036.html",
+          "published_at": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-LEU",
+      "signal_type": "rebound",
+      "region": "US",
+      "currency": "USD",
+      "run_date": "2026-12-12",
+      "ticker": "LEU",
+      "company_name": "Centrus Energy Corp.",
+      "theme": "Nuclear & Clean Power",
+      "category": {
+        "sector": "Energy",
+        "industry": "Uranium"
+      },
+      "price": 70.94,
+      "fifty_two_week_low": 70.0,
+      "fifty_two_week_high": 345.6,
+      "pct_below_52w_high": 79.5,
+      "pct_above_52w_low": 1.4,
+      "market_cap_m": 1462.7,
+      "technicals": {
+        "rsi_14": 33.6,
+        "volume_ratio_20d": 1.47,
+        "is_green_reversal": false,
+        "rebound_score": 60,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 12,
+          "pullback_technicals": 18,
+          "analyst_upside": 18,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 2236.1,
+        "total_debt_m": 1178.8,
+        "cash_to_debt_ratio": 1.9,
+        "revenue_growth_pct": -25.9,
         "balance_sheet_healthy": true
       },
       "sec_catalysts": {
         "discovery_source": "watchlist",
         "tags": [
-          "SEC 8-K Items 2.02,7.01,9.01"
+          "SEC 8-K Items 7.01,9.01"
         ],
         "insider_buy_count": 0,
         "insider_buy_value_usd": 0.0,
         "insider_names": [],
-        "recent_8k_count": 2,
+        "recent_8k_count": 1,
         "recent_8k_items": [
-          "2.02",
           "7.01",
           "9.01"
         ],
         "recent_13d_13g_count": 0,
-        "latest_filing_date": "2026-12-10",
+        "latest_filing_date": "2026-12-08",
         "filing_urls": [
-          "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/0001437749-26-039288-index.htm",
-          "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039097/0001437749-26-039097-index.htm"
+          "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/0001628280-26-077542-index.htm"
         ]
       },
       "analyst": {
-        "target_mean": 15.48,
-        "analyst_upside_pct": 206.6,
+        "target_mean": 170.95,
+        "analyst_upside_pct": 141.0,
         "recommendation": "buy",
-        "analyst_count": 11
+        "analyst_count": 20
       },
       "gemini": {
-        "powered_by_gemini": false,
+        "powered_by_gemini": true,
         "verdict": "Strong Rebound Setup",
-        "conviction_score": 6,
+        "conviction_score": 8,
         "risk_level": "High",
-        "expected_upside_range": "+103% to +238%",
-        "expected_upside_low": 103.3,
-        "expected_upside_high": 237.6,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "UEC -75% off high \u2022 WS +207% target",
-        "why_it_dipped": "UEC is down 75.2% from its 52-week high ($20.34) in the Nuclear & Clean Power theme with RSI-14 at 31.3.",
-        "why_it_can_rebound": "Scores 64/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. SEC EDGAR flags: SEC 8-K Items 2.02,7.01,9.01.",
-        "recent_news_and_filings": "SEC EDGAR flags: SEC 8-K Items 2.02,7.01,9.01. Latest headlines: Uranium Energy (UEC) Plunges 16%. These Figures Spooked Investors; Uranium Energy Q1 Earnings Call Highlights",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
+        "expected_upside_range": "+50% to +120%",
+        "expected_upside_low": 50.0,
+        "expected_upside_high": 120.0,
+        "expected_timeframe": "9-18 months",
+        "widget_headline": "LEU: Oversold HALEU Leader With $2.2B Cash Cushion",
+        "why_it_dipped": "LEU has fallen 79.5% from its 52-week high due to a sharp sector-wide selloff in nuclear fuel and advanced reactor names, compounded by macro rate pressures.",
+        "why_it_can_rebound": "Trading at an oversold RSI of 33.6, Centrus holds $2.24B in cash against $1.18B in debt and remains a critical domestic supplier of HALEU nuclear fuel. Secular demand for grid and AI data center baseload power supports a strong recovery.",
+        "recent_news_and_filings": "Recent SEC 8-K (Items 7.01, 9.01) provides operational updates while nuclear peers face volatility. Wall Street analysts hold a Buy consensus with a $170.95 target (+141.0%).",
+        "key_risks": "High capital expenditure requirements, government contracting/regulatory timelines, and nuclear fuel supply chain bottlenecks.",
         "citations": []
       },
       "recent_news": [
         {
-          "title": "Uranium Energy (UEC) Plunges 16%. These Figures Spooked Investors",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/uranium-energy-uec-plunges-16-025153840.html",
+          "title": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25?",
+          "publisher": "24/7 Wall St.",
+          "link": "https://247wallst.com/investing/2026/12/11/oklo-has-lost-26-in-a-month-despite-teaming-up-with-nvidia-and-los-alamos-to-speed-up-nuclear-fuel-development-what-will-it-take-to-get-oklo-stock-back-to-25/",
           "published_at": "2026-12-11"
         },
         {
-          "title": "Uranium Energy Q1 Earnings Call Highlights",
-          "publisher": "MarketBeat",
-          "link": "https://www.marketbeat.com/instant-alerts/transcript-uranium-energy-q1-earnings-call-highlights-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "published_at": "2026-12-10"
-        },
-        {
-          "title": "Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged ...",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/news/uranium-energy-corp-uec-q1-182023653.html",
-          "published_at": "2026-12-10"
-        },
-        {
-          "title": "Cameco Falls 4% as Uranium Stocks Slide Despite Demand \u201cThe Strongest We Have Seen in Decades\u201d",
+          "title": "Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55",
           "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades?ref=yahoofinance&tlnk=yf-261210-hgpv8cf2",
-          "published_at": "2026-12-10"
+          "link": "https://www.tikr.com/blog/is-ubs-wrong-to-keep-cutting-oklo-wall-street-still-sees-55?ref=yahoofinance&tlnk=yf-261210-q9mggq8j",
+          "published_at": "2026-12-09"
+        },
+        {
+          "title": "Energy Fuels Down 61% in the Past 6 Months: How to Play the Stock?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/energy-fuels-down-61-past-130100450.html",
+          "published_at": "2026-12-09"
+        },
+        {
+          "title": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo\u2019s First Isotope Deal",
+          "publisher": "TIKR",
+          "link": "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-13-as-the-ai-selloff-buries-oklos-first-isotope-deal?ref=yahoofinance&tlnk=yf-261208-4wvf7jrp",
+          "published_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-AMPY",
+      "signal_type": "rebound",
+      "region": "US",
+      "currency": "USD",
+      "run_date": "2026-12-12",
+      "ticker": "AMPY",
+      "company_name": "Amplify Energy Corp.",
+      "theme": "SEC 8-K Filings",
+      "category": {
+        "sector": "Energy",
+        "industry": "Oil & Gas E&P"
+      },
+      "price": 3.16,
+      "fifty_two_week_low": 3.14,
+      "fifty_two_week_high": 6.79,
+      "pct_below_52w_high": 53.5,
+      "pct_above_52w_low": 0.6,
+      "market_cap_m": 126.4,
+      "technicals": {
+        "rsi_14": 34.3,
+        "volume_ratio_20d": 2.74,
+        "is_green_reversal": false,
+        "rebound_score": 60,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 12,
+          "pullback_technicals": 22,
+          "analyst_upside": 14,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 10.0,
+        "total_debt_m": 5.5,
+        "cash_to_debt_ratio": 1.8,
+        "revenue_growth_pct": -22.5,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "sec_8k",
+        "tags": [
+          "SEC 8-K Items 1.01,2.03,9.01"
+        ],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 1,
+        "recent_8k_items": [
+          "1.01",
+          "2.03",
+          "9.01"
+        ],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "2026-12-04",
+        "filing_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1533924/000110465926134526/0001104659-26-134526-index.htm"
+        ]
+      },
+      "analyst": {
+        "target_mean": 7.75,
+        "analyst_upside_pct": 145.3,
+        "recommendation": "none",
+        "analyst_count": 2
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 6,
+        "risk_level": "High",
+        "expected_upside_range": "+30% to +80%",
+        "expected_upside_low": 30.0,
+        "expected_upside_high": 80.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "AMPY: Debt-Free Pivot & Oversold RSI 34.3 in Upstream",
+        "why_it_dipped": "AMPY fell 53.5% from its high as Brent crude prices slid, pressuring upstream oil and gas E&P equities.",
+        "why_it_can_rebound": "Amplify is simplifying its portfolio and moving toward a debt-free balance sheet ($10.0M cash vs $5.5M debt) to focus on Beta and Bairoil asset growth. At RSI 34.3, any stabilization in crude prices could spark a sharp mean-reversion bounce.",
+        "recent_news_and_filings": "Recent SEC 8-K (Items 1.01, 2.03, 9.01) details material agreements and debt/portfolio restructuring following Q3 earnings. Wall Street target sits at $7.75 (+145.3%).",
+        "key_risks": "Continued weakness in oil and gas prices, operational execution at Beta/Bairoil, and small-cap energy liquidity.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "3 Upstream Oil Stocks Retail Investors Are Watching As Brent Prices Slide",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/energy/articles/3-upstream-oil-stocks-retail-051849309.html",
+          "published_at": "2026-11-20"
+        },
+        {
+          "title": "Amplify Energy: Q3 Earnings Snapshot",
+          "publisher": "Associated Press",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amplify-energy-q3-earnings-snapshot-220212457.html",
+          "published_at": "2026-11-09"
+        },
+        {
+          "title": "Amplify Energy Simplifies Portfolio, Goes Debt-Free to Fuel Beta and Bairoil Growth",
+          "publisher": "MarketBeat",
+          "link": "https://www.marketbeat.com/instant-alerts/amplify-energy-simplifies-portfolio-goes-debt-free-to-fuel-beta-and-bairoil-growth-2026-08-20/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "published_at": "2026-08-20"
+        },
+        {
+          "title": "CRC Down 14.1% in 3 Months: Can Cost Gains Turn It Around?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/energy/articles/crc-down-14-1-3-112800650.html",
+          "published_at": "2026-08-19"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-DCOY",
+      "signal_type": "rebound",
+      "region": "US",
+      "currency": "USD",
+      "run_date": "2026-12-12",
+      "ticker": "DCOY",
+      "company_name": "Decoy Therapeutics Inc.",
+      "theme": "SEC 8-K Filings",
+      "category": {
+        "sector": "Healthcare",
+        "industry": "Biotechnology"
+      },
+      "price": 0.55,
+      "fifty_two_week_low": 0.5,
+      "fifty_two_week_high": 16.92,
+      "pct_below_52w_high": 96.7,
+      "pct_above_52w_low": 10.2,
+      "market_cap_m": 1.3,
+      "technicals": {
+        "rsi_14": 28.1,
+        "volume_ratio_20d": 1.2,
+        "is_green_reversal": false,
+        "rebound_score": 56,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 12,
+          "pullback_technicals": 18,
+          "analyst_upside": 14,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 8.2,
+        "total_debt_m": 0.0,
+        "cash_to_debt_ratio": 99.0,
+        "revenue_growth_pct": null,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "sec_8k",
+        "tags": [
+          "SEC 8-K Items 1.01,1.02,9.01"
+        ],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 1,
+        "recent_8k_items": [
+          "1.01",
+          "1.02",
+          "9.01"
+        ],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "2026-12-11",
+        "filing_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1615219/000119312526494629/0001193125-26-494629-index.htm"
+        ]
+      },
+      "analyst": {
+        "target_mean": 3.0,
+        "analyst_upside_pct": 444.4,
+        "recommendation": "none",
+        "analyst_count": 1
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Potential Value Trap",
+        "conviction_score": 2,
+        "risk_level": "Very High",
+        "expected_upside_range": "+0% to +50%",
+        "expected_upside_low": 0.0,
+        "expected_upside_high": 50.0,
+        "expected_timeframe": "3-6 months",
+        "widget_headline": "DCOY: $1.3M Micro-Cap Biotech Faces Delisting & Dilution",
+        "why_it_dipped": "DCOY has collapsed 96.7% from its 52-week high to $0.55, reflecting severe micro-cap biotech distress and heavy historical dilution.",
+        "why_it_can_rebound": "While it holds $8.2M in cash with zero debt and saw a brief speculative spike, a $1.3M market cap at sub-$1 pricing carries extreme delisting and reverse-split risks.",
+        "recent_news_and_filings": "Filed SEC 8-K (Items 1.01, 1.02, 9.01) alongside Q3 earnings, followed by a volatile retail-driven rally.",
+        "key_risks": "Nasdaq delisting/reverse-split risk, severe future dilution, and lack of institutional sponsorship.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Decoy Therapeutics: Q3 Earnings Snapshot",
+          "publisher": "Associated Press",
+          "link": "https://finance.yahoo.com/healthcare/articles/decoy-therapeutics-q3-earnings-snapshot-225509142.html",
+          "published_at": "2026-11-12"
+        },
+        {
+          "title": "DCOY Stock Nearly Doubled In Value Today \u2013 What\u2019s Driving This Mega Rally?",
+          "publisher": "Stocktwits",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dcoy-stock-nearly-doubled-in-value-today-what-s-driving-this-mega-rally-june-29-2026/cZ19XyoR7LE",
+          "published_at": "2026-06-29"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-CWR.L",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "GBP",
+      "run_date": "2026-12-12",
+      "ticker": "CWR.L",
+      "company_name": "CERES POWER HOLDINGS PLC ORD 10",
+      "theme": "EU Clean Energy & Grid",
+      "category": {
+        "sector": "Industrials",
+        "industry": "Electrical Equipment & Parts"
+      },
+      "price": 2.26,
+      "fifty_two_week_low": 2.06,
+      "fifty_two_week_high": 8.72,
+      "pct_below_52w_high": 74.1,
+      "pct_above_52w_low": 9.8,
+      "market_cap_m": 483.8,
+      "technicals": {
+        "rsi_14": 41.8,
+        "volume_ratio_20d": 0.66,
+        "is_green_reversal": false,
+        "rebound_score": 44,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 14,
+          "analyst_upside": 18,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 172.0,
+        "total_debt_m": 2.0,
+        "cash_to_debt_ratio": 84.28,
+        "revenue_growth_pct": 7.9,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 7.83,
+        "analyst_upside_pct": 246.1,
+        "recommendation": "buy",
+        "analyst_count": 7
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 5,
+        "risk_level": "High",
+        "expected_upside_range": "+25% to +80%",
+        "expected_upside_low": 25.0,
+        "expected_upside_high": 80.0,
+        "expected_timeframe": "12-24 months",
+        "widget_headline": "CWR.L: Cash-Rich UK Fuel Cell Licensor at 74% Discount",
+        "why_it_dipped": "CWR.L fell 74.1% from its 52-week high due to prolonged investor skepticism toward UK clean-energy and fuel-cell equities.",
+        "why_it_can_rebound": "With 172.0M GBP in cash and only 2.0M GBP in debt, Ceres Power has a strong runway to commercialize its solid oxide fuel cell and electrolysis licensing model without immediate dilution.",
+        "recent_news_and_filings": "Featured in UK growth stock watchlists with a Wall Street Buy consensus and a 7.83 GBP target (+246.1%).",
+        "key_risks": "Slow commercial adoption of hydrogen/fuel-cell tech, partner licensing delays, and persistent UK small-cap outflows.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Ceres Power Holdings And 2 British Growth Stocks To Watch",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ceres-power-holdings-2-british-191305489.html",
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "British Growth Stocks To Own In December 2026",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/british-growth-stocks-own-december-161243762.html",
+          "published_at": "2026-12-04"
+        },
+        {
+          "title": "Sat Out Ceres Power's Rally? Here Is What Holders Saw",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sat-ceres-powers-rally-holders-001456346.html",
+          "published_at": "2026-12-02"
+        },
+        {
+          "title": "Integrated Diagnostics Holdings And 2 British Growth Stocks To Watch",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/integrated-diagnostics-holdings-2-british-191104818.html",
+          "published_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-ITM.L",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "GBP",
+      "run_date": "2026-12-12",
+      "ticker": "ITM.L",
+      "company_name": "ITM POWER PLC ORD 5P",
+      "theme": "EU Clean Energy & Grid",
+      "category": {
+        "sector": "Industrials",
+        "industry": "Specialty Industrial Machinery"
+      },
+      "price": 0.59,
+      "fifty_two_week_low": 0.57,
+      "fifty_two_week_high": 2.2,
+      "pct_below_52w_high": 73.0,
+      "pct_above_52w_low": 3.2,
+      "market_cap_m": 409.5,
+      "technicals": {
+        "rsi_14": 36.4,
+        "volume_ratio_20d": 0.86,
+        "is_green_reversal": false,
+        "rebound_score": 44,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 14,
+          "analyst_upside": 18,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 215.6,
+        "total_debt_m": 14.1,
+        "cash_to_debt_ratio": 15.3,
+        "revenue_growth_pct": 143.9,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 1.33,
+        "analyst_upside_pct": 123.9,
+        "recommendation": "buy",
+        "analyst_count": 11
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 5,
+        "risk_level": "High",
+        "expected_upside_range": "+25% to +75%",
+        "expected_upside_low": 25.0,
+        "expected_upside_high": 75.0,
+        "expected_timeframe": "12-18 months",
+        "widget_headline": "ITM.L: Goldman Upgrade & 215M GBP Cash Cushion",
+        "why_it_dipped": "ITM.L slid 73.0% from its high despite FY earnings progress, weighed down by green hydrogen sector headwinds and profitability timelines.",
+        "why_it_can_rebound": "Goldman Sachs recently upgraded ITM Power, noting the share slump has improved the risk-reward balance. Its 215.6M GBP cash pile versus 14.1M GBP debt provides substantial operational runway.",
+        "recent_news_and_filings": "Upgraded by Goldman Sachs on improved risk-reward; Wall Street consensus is Buy with a 1.33 GBP target (+123.9%).",
+        "key_risks": "Continued cash burn, green hydrogen project FID delays, and intense electrolyzer competition.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Goldman upgrades ITM Power as share slump improves risk-reward balance",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-upgrades-itm-power-share-123339048.html",
+          "published_at": "2026-11-24"
+        },
+        {
+          "title": "Sat Out ITM Power's Rally? Here Is What Holders Saw",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sat-itm-powers-rally-holders-161140236.html",
+          "published_at": "2026-10-29"
+        },
+        {
+          "title": "ITM Power (AIM:ITM) Stock Price Slides Despite FY Earnings Progress",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/itm-power-aim-itm-stock-031948482.html",
+          "published_at": "2026-10-21"
+        },
+        {
+          "title": "Kodal Minerals, Sunda Energy, Gelion, ITM Power - Small Cap Snapshot",
+          "publisher": "Proactive",
+          "link": "https://finance.yahoo.com/video/kodal-minerals-sunda-energy-gelion-084926137.html",
+          "published_at": "2026-10-19"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-AIXA.DE",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "EUR",
+      "run_date": "2026-12-12",
+      "ticker": "AIXA.DE",
+      "company_name": "AIXTRON SE N",
+      "theme": "EU Semis & Tech",
+      "category": {
+        "sector": "Technology",
+        "industry": "Semiconductor Equipment & Materials"
+      },
+      "price": 29.19,
+      "fifty_two_week_low": 16.32,
+      "fifty_two_week_high": 62.66,
+      "pct_below_52w_high": 53.4,
+      "pct_above_52w_low": 78.9,
+      "market_cap_m": 3292.2,
+      "technicals": {
+        "rsi_14": 45.4,
+        "volume_ratio_20d": 0.91,
+        "is_green_reversal": false,
+        "rebound_score": 40,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 10,
+          "analyst_upside": 18,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 944.8,
+        "total_debt_m": 357.4,
+        "cash_to_debt_ratio": 2.64,
+        "revenue_growth_pct": 53.6,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 44.98,
+        "analyst_upside_pct": 54.1,
+        "recommendation": "buy",
+        "analyst_count": 15
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Strong Rebound Setup",
+        "conviction_score": 8,
+        "risk_level": "Moderate",
+        "expected_upside_range": "+25% to +50%",
+        "expected_upside_low": 25.0,
+        "expected_upside_high": 50.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "AIXA.DE: Share Buyback & ALD Acquisition Into Chip Dip",
+        "why_it_dipped": "AIXA.DE dropped 53.4% from its high as European semiconductor equipment stocks sold off on Fed rate hike fears and reports of slower near-term AI funding.",
+        "why_it_can_rebound": "Aixtron has a healthy balance sheet ($944.8M cash vs $357.4M debt) and recently announced a share buyback alongside acquiring ALD firm ISAC Research. This capital return and strategic expansion should support a rebound as AI chip sentiment stabilizes.",
+        "recent_news_and_filings": "Aixtron announced the acquisition of ISAC Research and launched a share buyback program amid a sector-wide tech selloff. Analysts maintain a Buy rating with a 44.98 EUR target (+54.1%).",
+        "key_risks": "Cyclical semiconductor capex slowdowns, SiC/GaN adoption delays, and European macro headwinds.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/european-chip-stocks-slide-fed-090441904.html",
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "published_at": "2026-12-04"
+        },
+        {
+          "title": "Aixtron SE to buy ALD firm ISAC Research, launches share buyback",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aixtron-se-buy-ald-firm-060412639.html",
+          "published_at": "2026-12-02"
+        },
+        {
+          "title": "3 Semiconductor Stocks Tied To Onshoring As China Supply Chains Shift",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-tied-onshoring-051104260.html",
+          "published_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-VLA.PA",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "EUR",
+      "run_date": "2026-12-12",
+      "ticker": "VLA.PA",
+      "company_name": "VALNEVA SE",
+      "theme": "EU Semis & Tech",
+      "category": {
+        "sector": "Healthcare",
+        "industry": "Biotechnology"
+      },
+      "price": 2.29,
+      "fifty_two_week_low": 2.03,
+      "fifty_two_week_high": 5.15,
+      "pct_below_52w_high": 55.5,
+      "pct_above_52w_low": 12.6,
+      "market_cap_m": 435.7,
+      "technicals": {
+        "rsi_14": 37.5,
+        "volume_ratio_20d": 0.69,
+        "is_green_reversal": false,
+        "rebound_score": 40,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 14,
+          "analyst_upside": 18,
+          "balance_sheet": 8
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 85.2,
+        "total_debt_m": 210.2,
+        "cash_to_debt_ratio": 0.41,
+        "revenue_growth_pct": -38.3,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 6.18,
+        "analyst_upside_pct": 169.8,
+        "recommendation": "buy",
+        "analyst_count": 7
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 6,
+        "risk_level": "High",
+        "expected_upside_range": "+35% to +90%",
+        "expected_upside_low": 35.0,
+        "expected_upside_high": 90.0,
+        "expected_timeframe": "9-15 months",
+        "widget_headline": "VLA.PA: $75M US DoD Vaccine Contract Offsets Biotech Dip",
+        "why_it_dipped": "VLA.PA declined 55.5% from its 52-week high amid broader European biotech weakness and investor caution over its debt load ($210.2M debt vs $85.2M cash).",
+        "why_it_can_rebound": "Valneva recently secured a $75M US Department of Defense contract for its Japanese encephalitis vaccine, providing non-dilutive revenue visibility. Recent analyst upgrades highlight potential for a commercial-driven recovery.",
+        "recent_news_and_filings": "Secured a $75M US DoD contract and received a Buy upgrade from Wall Street, with an average price target of 6.18 EUR (+169.8%).",
+        "key_risks": "High debt-to-cash ratio, clinical/regulatory setbacks, and potential refinancing or dilution risk.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Does Valneva (VALN) Have the Potential to Rally 102.89% as Wall Street Analysts Expect?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/does-valneva-valn-potential-rally-135504396.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "title": "Valneva secures $75m US DoD contract for Japanese encephalitis vaccine",
+          "publisher": "Pharmaceutical Technology",
+          "link": "https://www.pharmaceutical-technology.com/news/valneva-secures-75m-us-dod-contract-for-japanese-encephalitis-vaccine/",
+          "published_at": "2026-11-30"
+        },
+        {
+          "title": "Valneva (VALN) Upgraded to Buy: Here's What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/valneva-valn-upgraded-buy-heres-160005560.html",
+          "published_at": "2026-11-30"
+        },
+        {
+          "title": "Valneva jumps 6% after $53 mln U.S. military vaccine supply deal",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/healthcare/articles/valneva-jumps-6-53-mln-092449164.html",
+          "published_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-SOI.PA",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "EUR",
+      "run_date": "2026-12-12",
+      "ticker": "SOI.PA",
+      "company_name": "SOITEC",
+      "theme": "EU Semis & Tech",
+      "category": {
+        "sector": "Technology",
+        "industry": "Semiconductor Equipment & Materials"
+      },
+      "price": 107.25,
+      "fifty_two_week_low": 22.64,
+      "fifty_two_week_high": 200.5,
+      "pct_below_52w_high": 46.5,
+      "pct_above_52w_low": 373.7,
+      "market_cap_m": 3838.7,
+      "technicals": {
+        "rsi_14": 50.5,
+        "volume_ratio_20d": 0.66,
+        "is_green_reversal": false,
+        "rebound_score": 40,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 10,
+          "analyst_upside": 18,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 1253.8,
+        "total_debt_m": 1097.3,
+        "cash_to_debt_ratio": 1.14,
+        "revenue_growth_pct": 37.3,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 165.16,
+        "analyst_upside_pct": 54.0,
+        "recommendation": "buy",
+        "analyst_count": 19
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 6,
+        "risk_level": "Moderate",
+        "expected_upside_range": "+20% to +45%",
+        "expected_upside_low": 20.0,
+        "expected_upside_high": 45.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "SOI.PA: Eurozone AI Substrate Play on Macro Pullback",
+        "why_it_dipped": "SOI.PA pulled back 46.5% from its high alongside European semiconductor peers on macro rate fears and AI spending concerns.",
+        "why_it_can_rebound": "Soitec's specialty substrates remain essential for Eurozone AI, cloud, and data center growth, and its $1.25B cash position covers its $1.10B debt. Rebounding AI sentiment could lift the stock back toward analyst targets.",
+        "recent_news_and_filings": "Stock experienced volatility during the European chip selloff but retains a Buy consensus with a 165.16 EUR target (+54.0%).",
+        "key_risks": "Smartphone and automotive end-market softness, high debt load, and prolonged European tech multiple compression.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/european-chip-stocks-slide-fed-090441904.html",
+          "published_at": "2026-12-11"
+        },
+        {
+          "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves",
+          "publisher": "The Wall Street Journal",
+          "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?siteid=yhoof2&yptr=yahoo",
+          "published_at": "2026-12-08"
+        },
+        {
+          "title": "3 Eurozone AI Stocks With Cloud And Data Center Growth Potential",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/3-eurozone-ai-stocks-cloud-101230123.html",
+          "published_at": "2026-12-04"
+        },
+        {
+          "title": "Soitec (ENXTPA:SOI) Stock Looks Above Fair Value On Sales",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/soitec-enxtpa-soi-stock-looks-091602091.html",
+          "published_at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "REBOUND-R3NK.DE",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "EUR",
+      "run_date": "2026-12-12",
+      "ticker": "R3NK.DE",
+      "company_name": "RENK Group AG I",
+      "theme": "EU Defense & Space",
+      "category": {
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense"
+      },
+      "price": 37.41,
+      "fifty_two_week_low": 30.46,
+      "fifty_two_week_high": 66.9,
+      "pct_below_52w_high": 44.1,
+      "pct_above_52w_low": 22.8,
+      "market_cap_m": 3740.5,
+      "technicals": {
+        "rsi_14": 61.9,
+        "volume_ratio_20d": 0.8,
+        "is_green_reversal": true,
+        "rebound_score": 36,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 10,
+          "analyst_upside": 18,
+          "balance_sheet": 8
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 147.0,
+        "total_debt_m": 546.9,
+        "cash_to_debt_ratio": 0.27,
+        "revenue_growth_pct": 12.1,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 55.56,
+        "analyst_upside_pct": 48.5,
+        "recommendation": "buy",
+        "analyst_count": 17
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 5,
+        "risk_level": "Moderate",
+        "expected_upside_range": "+15% to +35%",
+        "expected_upside_low": 15.0,
+        "expected_upside_high": 35.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "R3NK.DE: Defense Pullback Faces JPM Caution & High Debt",
+        "why_it_dipped": "R3NK.DE pulled back 44.1% from its high as analysts reset growth expectations and J.P. Morgan turned cautious on shifting battlefield technology.",
+        "why_it_can_rebound": "European defense spending remains structurally elevated, and RENK's backlog provides medium-term revenue visibility. However, with RSI at 61.9 and $546.9M in debt vs $147.0M cash, it is not yet technically oversold.",
+        "recent_news_and_filings": "J.P. Morgan turned cautious, cutting fair value estimates, though broader analyst consensus remains Buy with a 55.56 EUR target (+48.5%).",
+        "key_risks": "Valuation compression, shifts away from traditional armored vehicle transmissions, and elevated leverage.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "RENK Group (XTRA:R3NK) Stock Looks Overvalued On Its 38% One Year Fall",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/renk-group-xtra-r3nk-stock-232350265.html",
+          "published_at": "2026-12-08"
+        },
+        {
+          "title": "J.P. Morgan turns cautious on Renk as battlefield technology shifts; stock down 5%",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-turns-cautious-102146628.html",
+          "published_at": "2026-12-07"
+        },
+        {
+          "title": "RENK Group (DB:R3NK) Stock Sees Modest Fair Value Cut As Analysts Reset Growth Views",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/renk-group-db-r3nk-stock-001937272.html",
+          "published_at": "2026-11-29"
+        },
+        {
+          "title": "RENK (XTRA:R3NK) Stock Still Looks Stretched Following Defense Deal News",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/renk-xtra-r3nk-stock-still-211210617.html",
+          "published_at": "2026-11-09"
         }
       ]
     },
@@ -592,319 +1615,6 @@
       ]
     },
     {
-      "id": "REBOUND-MGNX",
-      "signal_type": "rebound",
-      "region": "US",
-      "currency": "USD",
-      "run_date": "2026-12-11",
-      "ticker": "MGNX",
-      "company_name": "MacroGenics, Inc.",
-      "theme": "SEC 8-K Filings",
-      "category": {
-        "sector": "Healthcare",
-        "industry": "Biotechnology"
-      },
-      "price": 1.95,
-      "fifty_two_week_low": 1.32,
-      "fifty_two_week_high": 5.08,
-      "pct_below_52w_high": 61.6,
-      "pct_above_52w_low": 47.7,
-      "market_cap_m": 124.6,
-      "technicals": {
-        "rsi_14": 36.7,
-        "volume_ratio_20d": 0.35,
-        "is_green_reversal": false,
-        "rebound_score": 56,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 12,
-          "pullback_technicals": 14,
-          "analyst_upside": 18,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 287.7,
-        "total_debt_m": 34.9,
-        "cash_to_debt_ratio": 8.25,
-        "revenue_growth_pct": -64.8,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "sec_8k",
-        "tags": [
-          "SEC 8-K Items 1.01"
-        ],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 1,
-        "recent_8k_items": [
-          "1.01"
-        ],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "2026-12-04",
-        "filing_urls": [
-          "https://www.sec.gov/Archives/edgar/data/1125345/000112534526000079/0001125345-26-000079-index.htm"
-        ]
-      },
-      "analyst": {
-        "target_mean": 7.0,
-        "analyst_upside_pct": 259.0,
-        "recommendation": "buy",
-        "analyst_count": 3
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 6,
-        "risk_level": "Very High",
-        "expected_upside_range": "+130% to +298%",
-        "expected_upside_low": 129.5,
-        "expected_upside_high": 297.8,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "MGNX -62% off high \u2022 WS +259% target",
-        "why_it_dipped": "MGNX is down 61.6% from its 52-week high ($5.08) in the SEC 8-K Filings theme with RSI-14 at 36.7.",
-        "why_it_can_rebound": "Scores 56/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. SEC EDGAR flags: SEC 8-K Items 1.01.",
-        "recent_news_and_filings": "SEC EDGAR flags: SEC 8-K Items 1.01. Latest headlines: MacroGenics (MGNX) Reports Q3 Loss, Lags Revenue Estimates; MacroGenics: Q3 Earnings Snapshot",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "MacroGenics (MGNX) Reports Q3 Loss, Lags Revenue Estimates",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/healthcare/articles/macrogenics-mgnx-reports-q3-loss-212503250.html",
-          "published_at": "2026-11-12"
-        },
-        {
-          "title": "MacroGenics: Q3 Earnings Snapshot",
-          "publisher": "Associated Press",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/macrogenics-q3-earnings-snapshot-211659351.html",
-          "published_at": "2026-11-12"
-        },
-        {
-          "title": "ResMed (RMD) Beats Q1 Earnings and Revenue Estimates",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/resmed-rmd-beats-q1-earnings-203505685.html",
-          "published_at": "2026-10-29"
-        },
-        {
-          "title": "Is MacroGenics (MGNX) Stock Outpacing Its Medical Peers This Year?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/macrogenics-mgnx-stock-outpacing-medical-124004036.html",
-          "published_at": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-LEU",
-      "signal_type": "rebound",
-      "region": "US",
-      "currency": "USD",
-      "run_date": "2026-12-11",
-      "ticker": "LEU",
-      "company_name": "Centrus Energy Corp.",
-      "theme": "Nuclear & Clean Power",
-      "category": {
-        "sector": "Energy",
-        "industry": "Uranium"
-      },
-      "price": 74.25,
-      "fifty_two_week_low": 71.28,
-      "fifty_two_week_high": 345.6,
-      "pct_below_52w_high": 78.5,
-      "pct_above_52w_low": 4.2,
-      "market_cap_m": 1530.9,
-      "technicals": {
-        "rsi_14": 35.4,
-        "volume_ratio_20d": 0.89,
-        "is_green_reversal": false,
-        "rebound_score": 56,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 12,
-          "pullback_technicals": 14,
-          "analyst_upside": 18,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 2236.1,
-        "total_debt_m": 1178.8,
-        "cash_to_debt_ratio": 1.9,
-        "revenue_growth_pct": -25.9,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [
-          "SEC 8-K Items 7.01,9.01"
-        ],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 1,
-        "recent_8k_items": [
-          "7.01",
-          "9.01"
-        ],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "2026-12-08",
-        "filing_urls": [
-          "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/0001628280-26-077542-index.htm"
-        ]
-      },
-      "analyst": {
-        "target_mean": 170.95,
-        "analyst_upside_pct": 130.2,
-        "recommendation": "buy",
-        "analyst_count": 20
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 6,
-        "risk_level": "High",
-        "expected_upside_range": "+65% to +150%",
-        "expected_upside_low": 65.1,
-        "expected_upside_high": 149.8,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "LEU -79% off high \u2022 WS +130% target",
-        "why_it_dipped": "LEU is down 78.5% from its 52-week high ($345.60) in the Nuclear & Clean Power theme with RSI-14 at 35.4.",
-        "why_it_can_rebound": "Scores 56/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. SEC EDGAR flags: SEC 8-K Items 7.01,9.01.",
-        "recent_news_and_filings": "SEC EDGAR flags: SEC 8-K Items 7.01,9.01. Latest headlines: Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55; Energy Fuels Down 61% in the Past 6 Months: How to Play the Stock?",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/is-ubs-wrong-to-keep-cutting-oklo-wall-street-still-sees-55?ref=yahoofinance&tlnk=yf-261210-q9mggq8j",
-          "published_at": "2026-12-09"
-        },
-        {
-          "title": "Energy Fuels Down 61% in the Past 6 Months: How to Play the Stock?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/energy-fuels-down-61-past-130100450.html",
-          "published_at": "2026-12-09"
-        },
-        {
-          "title": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo\u2019s First Isotope Deal",
-          "publisher": "TIKR",
-          "link": "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-13-as-the-ai-selloff-buries-oklos-first-isotope-deal?ref=yahoofinance&tlnk=yf-261208-4wvf7jrp",
-          "published_at": "2026-12-08"
-        },
-        {
-          "title": "Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/centrus-energy-leu-could-61-231713152.html",
-          "published_at": "2026-12-07"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-ITM.L",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "GBP",
-      "run_date": "2026-12-11",
-      "ticker": "ITM.L",
-      "company_name": "ITM POWER PLC ORD 5P",
-      "theme": "EU Clean Energy & Grid",
-      "category": {
-        "sector": "Industrials",
-        "industry": "Specialty Industrial Machinery"
-      },
-      "price": 0.6,
-      "fifty_two_week_low": 0.57,
-      "fifty_two_week_high": 2.2,
-      "pct_below_52w_high": 72.5,
-      "pct_above_52w_low": 5.1,
-      "market_cap_m": 417.1,
-      "technicals": {
-        "rsi_14": 39.3,
-        "volume_ratio_20d": 0.43,
-        "is_green_reversal": true,
-        "rebound_score": 44,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 14,
-          "analyst_upside": 18,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 215.6,
-        "total_debt_m": 14.1,
-        "cash_to_debt_ratio": 15.3,
-        "revenue_growth_pct": 143.9,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 1.33,
-        "analyst_upside_pct": 119.8,
-        "recommendation": "buy",
-        "analyst_count": 11
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 4,
-        "risk_level": "Very High",
-        "expected_upside_range": "+60% to +138%",
-        "expected_upside_low": 59.9,
-        "expected_upside_high": 137.7,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "ITM.L -72% off high \u2022 WS +120% target",
-        "why_it_dipped": "ITM.L is down 72.5% from its 52-week high ($2.20) in the EU Clean Energy & Grid theme with RSI-14 at 39.3.",
-        "why_it_can_rebound": "Scores 44/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. Monitored via high-conviction thematic watchlist.",
-        "recent_news_and_filings": "Monitored via high-conviction thematic watchlist. Latest headlines: Goldman upgrades ITM Power as share slump improves risk-reward balance; Sat Out ITM Power's Rally? Here Is What Holders Saw",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "Goldman upgrades ITM Power as share slump improves risk-reward balance",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-upgrades-itm-power-share-123339048.html",
-          "published_at": "2026-11-24"
-        },
-        {
-          "title": "Sat Out ITM Power's Rally? Here Is What Holders Saw",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sat-itm-powers-rally-holders-161140236.html",
-          "published_at": "2026-10-29"
-        },
-        {
-          "title": "ITM Power (AIM:ITM) Stock Price Slides Despite FY Earnings Progress",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/itm-power-aim-itm-stock-031948482.html",
-          "published_at": "2026-10-21"
-        },
-        {
-          "title": "Kodal Minerals, Sunda Energy, Gelion, ITM Power - Small Cap Snapshot",
-          "publisher": "Proactive",
-          "link": "https://finance.yahoo.com/video/kodal-minerals-sunda-energy-gelion-084926137.html",
-          "published_at": "2026-10-19"
-        }
-      ]
-    },
-    {
       "id": "REBOUND-CHRT.L",
       "signal_type": "rebound",
       "region": "EU",
@@ -1001,406 +1711,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/3-british-undervalued-stocks-trading-051056361.html",
           "published_at": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-VLA.PA",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "EUR",
-      "run_date": "2026-12-11",
-      "ticker": "VLA.PA",
-      "company_name": "VALNEVA SE",
-      "theme": "EU Semis & Tech",
-      "category": {
-        "sector": "Healthcare",
-        "industry": "Biotechnology"
-      },
-      "price": 2.29,
-      "fifty_two_week_low": 2.03,
-      "fifty_two_week_high": 5.15,
-      "pct_below_52w_high": 55.6,
-      "pct_above_52w_low": 12.6,
-      "market_cap_m": 435.5,
-      "technicals": {
-        "rsi_14": 39.7,
-        "volume_ratio_20d": 0.8,
-        "is_green_reversal": false,
-        "rebound_score": 40,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 14,
-          "analyst_upside": 18,
-          "balance_sheet": 8
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 85.2,
-        "total_debt_m": 210.2,
-        "cash_to_debt_ratio": 0.41,
-        "revenue_growth_pct": -38.3,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 6.18,
-        "analyst_upside_pct": 169.9,
-        "recommendation": "buy",
-        "analyst_count": 7
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 4,
-        "risk_level": "Very High",
-        "expected_upside_range": "+85% to +195%",
-        "expected_upside_low": 85.0,
-        "expected_upside_high": 195.4,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "VLA.PA -56% off high \u2022 WS +170% target",
-        "why_it_dipped": "VLA.PA is down 55.6% from its 52-week high ($5.15) in the EU Semis & Tech theme with RSI-14 at 39.7.",
-        "why_it_can_rebound": "Scores 40/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. Monitored via high-conviction thematic watchlist.",
-        "recent_news_and_filings": "Monitored via high-conviction thematic watchlist. Latest headlines: Does Valneva (VALN) Have the Potential to Rally 102.89% as Wall Street Analysts Expect?; Valneva secures $75m US DoD contract for Japanese encephalitis vaccine",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "Does Valneva (VALN) Have the Potential to Rally 102.89% as Wall Street Analysts Expect?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/does-valneva-valn-potential-rally-135504396.html",
-          "published_at": "2026-12-01"
-        },
-        {
-          "title": "Valneva secures $75m US DoD contract for Japanese encephalitis vaccine",
-          "publisher": "Pharmaceutical Technology",
-          "link": "https://www.pharmaceutical-technology.com/news/valneva-secures-75m-us-dod-contract-for-japanese-encephalitis-vaccine/",
-          "published_at": "2026-11-30"
-        },
-        {
-          "title": "Valneva (VALN) Upgraded to Buy: Here's What You Should Know",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/valneva-valn-upgraded-buy-heres-160005560.html",
-          "published_at": "2026-11-30"
-        },
-        {
-          "title": "Valneva jumps 6% after $53 mln U.S. military vaccine supply deal",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/healthcare/articles/valneva-jumps-6-53-mln-092449164.html",
-          "published_at": "2026-11-30"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-AIXA.DE",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "EUR",
-      "run_date": "2026-12-11",
-      "ticker": "AIXA.DE",
-      "company_name": "AIXTRON SE N",
-      "theme": "EU Semis & Tech",
-      "category": {
-        "sector": "Technology",
-        "industry": "Semiconductor Equipment & Materials"
-      },
-      "price": 28.45,
-      "fifty_two_week_low": 16.32,
-      "fifty_two_week_high": 62.66,
-      "pct_below_52w_high": 54.6,
-      "pct_above_52w_low": 74.4,
-      "market_cap_m": 3208.8,
-      "technicals": {
-        "rsi_14": 46.4,
-        "volume_ratio_20d": 0.89,
-        "is_green_reversal": true,
-        "rebound_score": 40,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 10,
-          "analyst_upside": 18,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 944.8,
-        "total_debt_m": 357.4,
-        "cash_to_debt_ratio": 2.64,
-        "revenue_growth_pct": 53.6,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 44.98,
-        "analyst_upside_pct": 58.1,
-        "recommendation": "buy",
-        "analyst_count": 15
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 4,
-        "risk_level": "High",
-        "expected_upside_range": "+29% to +67%",
-        "expected_upside_low": 29.1,
-        "expected_upside_high": 66.8,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "AIXA.DE -55% off high \u2022 WS +58% target",
-        "why_it_dipped": "AIXA.DE is down 54.6% from its 52-week high ($62.66) in the EU Semis & Tech theme with RSI-14 at 46.4.",
-        "why_it_can_rebound": "Scores 40/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. Monitored via high-conviction thematic watchlist.",
-        "recent_news_and_filings": "Monitored via high-conviction thematic watchlist. Latest headlines: Global AI chip stocks fall on report OpenAI revenue missed internal target; Aixtron SE to buy ALD firm ISAC Research, launches share buyback",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
-          "published_at": "2026-12-04"
-        },
-        {
-          "title": "Aixtron SE to buy ALD firm ISAC Research, launches share buyback",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/aixtron-se-buy-ald-firm-060412639.html",
-          "published_at": "2026-12-02"
-        },
-        {
-          "title": "3 Semiconductor Stocks Tied To Onshoring As China Supply Chains Shift",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-tied-onshoring-051104260.html",
-          "published_at": "2026-12-01"
-        },
-        {
-          "title": "European shares log modest November loss on AI concerns; Spanish elections in focus",
-          "publisher": "Reuters",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-tech-boost-082125436.html",
-          "published_at": "2026-11-30"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-SOI.PA",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "EUR",
-      "run_date": "2026-12-11",
-      "ticker": "SOI.PA",
-      "company_name": "SOITEC",
-      "theme": "EU Semis & Tech",
-      "category": {
-        "sector": "Technology",
-        "industry": "Semiconductor Equipment & Materials"
-      },
-      "price": 106.7,
-      "fifty_two_week_low": 22.64,
-      "fifty_two_week_high": 200.5,
-      "pct_below_52w_high": 46.8,
-      "pct_above_52w_low": 371.3,
-      "market_cap_m": 3819.0,
-      "technicals": {
-        "rsi_14": 51.2,
-        "volume_ratio_20d": 0.43,
-        "is_green_reversal": true,
-        "rebound_score": 40,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 10,
-          "analyst_upside": 18,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 1253.8,
-        "total_debt_m": 1097.3,
-        "cash_to_debt_ratio": 1.14,
-        "revenue_growth_pct": 37.3,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 165.16,
-        "analyst_upside_pct": 54.8,
-        "recommendation": "buy",
-        "analyst_count": 19
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 4,
-        "risk_level": "High",
-        "expected_upside_range": "+27% to +63%",
-        "expected_upside_low": 27.4,
-        "expected_upside_high": 63.0,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "SOI.PA -47% off high \u2022 WS +55% target",
-        "why_it_dipped": "SOI.PA is down 46.8% from its 52-week high ($200.50) in the EU Semis & Tech theme with RSI-14 at 51.2.",
-        "why_it_can_rebound": "Scores 40/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. Monitored via high-conviction thematic watchlist.",
-        "recent_news_and_filings": "Monitored via high-conviction thematic watchlist. Latest headlines: European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves; 3 Eurozone AI Stocks With Cloud And Data Center Growth Potential",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves",
-          "publisher": "The Wall Street Journal",
-          "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?siteid=yhoof2&yptr=yahoo",
-          "published_at": "2026-12-08"
-        },
-        {
-          "title": "3 Eurozone AI Stocks With Cloud And Data Center Growth Potential",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/3-eurozone-ai-stocks-cloud-101230123.html",
-          "published_at": "2026-12-04"
-        },
-        {
-          "title": "Soitec (ENXTPA:SOI) Stock Looks Above Fair Value On Sales",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/soitec-enxtpa-soi-stock-looks-091602091.html",
-          "published_at": "2026-12-04"
-        },
-        {
-          "title": "Europe's STOXX 600 ends slightly higher as defence, tech offset financials' slide",
-          "publisher": "Reuters",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-industrials-tech-082811434.html",
-          "published_at": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-CWR.L",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "GBP",
-      "run_date": "2026-12-11",
-      "ticker": "CWR.L",
-      "company_name": "CERES POWER HOLDINGS PLC ORD 10",
-      "theme": "EU Clean Energy & Grid",
-      "category": {
-        "sector": "Industrials",
-        "industry": "Electrical Equipment & Parts"
-      },
-      "price": 2.34,
-      "fifty_two_week_low": 2.06,
-      "fifty_two_week_high": 8.72,
-      "pct_below_52w_high": 73.2,
-      "pct_above_52w_low": 13.7,
-      "market_cap_m": 500.9,
-      "technicals": {
-        "rsi_14": 42.7,
-        "volume_ratio_20d": 0.74,
-        "is_green_reversal": true,
-        "rebound_score": 36,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 10,
-          "analyst_upside": 14,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 172.0,
-        "total_debt_m": 2.0,
-        "cash_to_debt_ratio": 84.28,
-        "revenue_growth_pct": 7.9,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 7.83,
-        "analyst_upside_pct": 234.3,
-        "recommendation": "none",
-        "analyst_count": 7
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 4,
-        "risk_level": "High",
-        "expected_upside_range": "+117% to +269%",
-        "expected_upside_low": 117.1,
-        "expected_upside_high": 269.4,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "CWR.L -73% off high \u2022 WS +234% target",
-        "why_it_dipped": "CWR.L is down 73.2% from its 52-week high ($8.72) in the EU Clean Energy & Grid theme with RSI-14 at 42.7.",
-        "why_it_can_rebound": "Scores 36/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. Monitored via high-conviction thematic watchlist.",
-        "recent_news_and_filings": "Monitored via high-conviction thematic watchlist. Latest headlines: British Growth Stocks To Own In December 2026; Sat Out Ceres Power's Rally? Here Is What Holders Saw",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "British Growth Stocks To Own In December 2026",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/british-growth-stocks-own-december-161243762.html",
-          "published_at": "2026-12-04"
-        },
-        {
-          "title": "Sat Out Ceres Power's Rally? Here Is What Holders Saw",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sat-ceres-powers-rally-holders-001456346.html",
-          "published_at": "2026-12-02"
-        },
-        {
-          "title": "Integrated Diagnostics Holdings And 2 British Growth Stocks To Watch",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/integrated-diagnostics-holdings-2-british-191104818.html",
-          "published_at": "2026-11-23"
-        },
-        {
-          "title": "Ceres Power wins new European manufacturing partner as UBS raises price target",
-          "publisher": "Proactive",
-          "link": "https://www.proactiveinvestors.com/companies/news/1101924/ceres-power-wins-new-european-manufacturing-partner-as-ubs-raises-price-target-1101924.html",
-          "published_at": "2026-11-17"
         }
       ]
     },
@@ -1620,106 +1930,6 @@
       ]
     },
     {
-      "id": "REBOUND-R3NK.DE",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "EUR",
-      "run_date": "2026-12-10",
-      "ticker": "R3NK.DE",
-      "company_name": "RENK Group AG I",
-      "theme": "EU Defense & Space",
-      "category": {
-        "sector": "Industrials",
-        "industry": "Aerospace & Defense"
-      },
-      "price": 37.25,
-      "fifty_two_week_low": 30.46,
-      "fifty_two_week_high": 66.9,
-      "pct_below_52w_high": 44.3,
-      "pct_above_52w_low": 22.3,
-      "market_cap_m": 3725.0,
-      "technicals": {
-        "rsi_14": 52.0,
-        "volume_ratio_20d": 1.89,
-        "is_green_reversal": true,
-        "rebound_score": 43,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 17,
-          "analyst_upside": 18,
-          "balance_sheet": 8
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 147.0,
-        "total_debt_m": 546.9,
-        "cash_to_debt_ratio": 0.27,
-        "revenue_growth_pct": 12.1,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 55.26,
-        "analyst_upside_pct": 48.4,
-        "recommendation": "buy",
-        "analyst_count": 17
-      },
-      "gemini": {
-        "powered_by_gemini": false,
-        "verdict": "Speculative Watch",
-        "conviction_score": 4,
-        "risk_level": "High",
-        "expected_upside_range": "+24% to +56%",
-        "expected_upside_low": 24.2,
-        "expected_upside_high": 55.6,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "R3NK.DE -44% off high \u2022 WS +48% target",
-        "why_it_dipped": "R3NK.DE is down 44.3% from its 52-week high ($66.90) in the EU Defense & Space theme with RSI-14 at 52.0.",
-        "why_it_can_rebound": "Scores 43/100 across pullback technicals, Wall Street targets, balance-sheet cushion, and SEC signals. Monitored via high-conviction thematic watchlist.",
-        "recent_news_and_filings": "Monitored via high-conviction thematic watchlist. Latest headlines: RENK Group (XTRA:R3NK) Stock Looks Overvalued On Its 38% One Year Fall; J.P. Morgan turns cautious on Renk as battlefield technology shifts; stock down 5%",
-        "key_risks": "High-beta thematic stocks can stay volatile or issue equity (dilution) during pullbacks; verify upcoming earnings and cash runway before sizing any position.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "RENK Group (XTRA:R3NK) Stock Looks Overvalued On Its 38% One Year Fall",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/renk-group-xtra-r3nk-stock-232350265.html",
-          "published_at": "2026-12-08"
-        },
-        {
-          "title": "J.P. Morgan turns cautious on Renk as battlefield technology shifts; stock down 5%",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-turns-cautious-102146628.html",
-          "published_at": "2026-12-07"
-        },
-        {
-          "title": "RENK Group (DB:R3NK) Stock Sees Modest Fair Value Cut As Analysts Reset Growth Views",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/renk-group-db-r3nk-stock-001937272.html",
-          "published_at": "2026-11-29"
-        },
-        {
-          "title": "RENK (XTRA:R3NK) Stock Still Looks Stretched Following Defense Deal News",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/renk-xtra-r3nk-stock-still-211210617.html",
-          "published_at": "2026-11-09"
-        }
-      ]
-    },
-    {
       "id": "REBOUND-ASTS",
       "signal_type": "rebound",
       "region": "US",
@@ -1822,114 +2032,6 @@
           "publisher": "TIKR",
           "link": "https://www.tikr.com/blog/ast-spacemobile-wins-from-blue-origins-10-billion-raise-its-bluebirds-17-to-19-are-booked-on-new-glenn?ref=yahoofinance&tlnk=yf-261208-cx52wj56",
           "published_at": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "id": "REBOUND-AMPY",
-      "signal_type": "rebound",
-      "region": "US",
-      "currency": "USD",
-      "run_date": "2026-12-08",
-      "ticker": "AMPY",
-      "company_name": "Amplify Energy Corp.",
-      "theme": "SEC 8-K Filings",
-      "category": {
-        "sector": "Energy",
-        "industry": "Oil & Gas E&P"
-      },
-      "price": 3.29,
-      "fifty_two_week_low": 3.14,
-      "fifty_two_week_high": 6.79,
-      "pct_below_52w_high": 51.5,
-      "pct_above_52w_low": 4.8,
-      "market_cap_m": 131.6,
-      "technicals": {
-        "rsi_14": 35.0,
-        "volume_ratio_20d": 0.19,
-        "is_green_reversal": false,
-        "rebound_score": 60,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 12,
-          "pullback_technicals": 18,
-          "analyst_upside": 18,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 10.0,
-        "total_debt_m": 5.5,
-        "cash_to_debt_ratio": 1.8,
-        "revenue_growth_pct": -22.5,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "sec_8k",
-        "tags": [
-          "SEC 8-K Items 1.01,2.03,9.01"
-        ],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 1,
-        "recent_8k_items": [
-          "1.01",
-          "2.03",
-          "9.01"
-        ],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "2026-12-04",
-        "filing_urls": [
-          "https://www.sec.gov/Archives/edgar/data/1533924/000110465926134526/0001104659-26-134526-index.htm"
-        ]
-      },
-      "analyst": {
-        "target_mean": 7.75,
-        "analyst_upside_pct": 135.6,
-        "recommendation": "strong_buy",
-        "analyst_count": 2
-      },
-      "gemini": {
-        "powered_by_gemini": true,
-        "verdict": "Speculative Watch",
-        "conviction_score": 6,
-        "risk_level": "High",
-        "expected_upside_range": "+30% to +75%",
-        "expected_upside_low": 30.0,
-        "expected_upside_high": 75.0,
-        "expected_timeframe": "6-12 months",
-        "widget_headline": "AMPY: Debt-free pivot & 8-K catalysts after oil-driven dip",
-        "why_it_dipped": "AMPY declined 51.5% from its $6.79 high as sliding Brent crude prices pressured upstream oil and gas E&P equities. Q3 earnings volatility also contributed to the pullback.",
-        "why_it_can_rebound": "Management has simplified the portfolio and moved toward a debt-free balance sheet ($10.0M cash vs. $5.5M debt) to fuel growth at its Beta and Bairoil assets. Recent 8-K filings (Items 1.01, 2.03, 9.01) point to active balance sheet optimization.",
-        "recent_news_and_filings": "SEC 8-K filings cover material agreements and financial obligations, while news highlights portfolio simplification and debt reduction. Analysts have a Strong Buy consensus with a $7.75 target.",
-        "key_risks": "Direct exposure to falling crude oil and natural gas prices, small-cap liquidity constraints, and operational execution at Beta and Bairoil.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "3 Upstream Oil Stocks Retail Investors Are Watching As Brent Prices Slide",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/energy/articles/3-upstream-oil-stocks-retail-051849309.html",
-          "published_at": "2026-11-20"
-        },
-        {
-          "title": "Amplify Energy: Q3 Earnings Snapshot",
-          "publisher": "Associated Press",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amplify-energy-q3-earnings-snapshot-220212457.html",
-          "published_at": "2026-11-09"
-        },
-        {
-          "title": "Amplify Energy Simplifies Portfolio, Goes Debt-Free to Fuel Beta and Bairoil Growth",
-          "publisher": "MarketBeat",
-          "link": "https://www.marketbeat.com/instant-alerts/amplify-energy-simplifies-portfolio-goes-debt-free-to-fuel-beta-and-bairoil-growth-2026-08-20/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "published_at": "2026-08-20"
-        },
-        {
-          "title": "CRC Down 14.1% in 3 Months: Can Cost Gains Turn It Around?",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/energy/articles/crc-down-14-1-3-112800650.html",
-          "published_at": "2026-08-19"
         }
       ]
     },
