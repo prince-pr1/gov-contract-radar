@@ -1,17 +1,19 @@
 {
   "app_name": "GovContract & Rebound Radar",
-  "updated_at": "2026-12-13T04:50:58.569377+00:00",
-  "run_date": "2026-12-13",
+  "updated_at": "2026-12-14T03:58:09.265939+00:00",
+  "run_date": "2026-12-14",
   "gemini_model": "gemini-4-hydrogen",
   "disclaimer": "Informational research only. Not financial advice.",
   "summary": {
-    "fetched_awards": 402,
-    "new_awards": 248,
-    "today_count": 0,
-    "recent_count": 0,
+    "fetched_awards": 381,
+    "new_awards": 215,
+    "today_count": 1,
+    "recent_count": 1,
     "rebound_count": 20,
     "rebound_scanned": 149,
-    "sectors": [],
+    "sectors": [
+      "Technology"
+    ],
     "themes": [
       "AI Power & Grid Storage",
       "EU Clean Energy & Grid",
@@ -21,74 +23,21 @@
       "SEC 8-K Filings",
       "Space & Satellite"
     ],
-    "top_ticker": "UEC",
-    "top_headline": "UEC: Insider Buys & $435M Cash Back Nuclear Rebound"
+    "top_ticker": "COK.DE",
+    "top_headline": "CANCOM (COK.DE) Wins $1.45M German IT Contract Near 52W Low"
   },
   "widget_slots": [
     {
       "rank": 1,
-      "region": "US",
-      "ticker": "UEC",
-      "sector": "Nuclear & Clean Power",
-      "price": "$5.16",
-      "above_low": "-75% off 52W high",
-      "contract": "Form 4 Insider Buys x3 ($252K)",
-      "upside": "+60% to +150%",
-      "score": "9/10",
-      "verdict": "Strong Rebound Setup",
-      "headline": "UEC: Insider Buys & $435M Cash Back Nuclear Rebound"
-    },
-    {
-      "rank": 2,
-      "region": "US",
-      "ticker": "AMPX",
-      "sector": "AI Power & Grid Storage",
-      "price": "$7.27",
-      "above_low": "-70% off 52W high",
-      "contract": "Form 4 Insider Buys x1 ($374K)",
-      "upside": "+45% to +120%",
-      "score": "7/10",
-      "verdict": "Strong Rebound Setup",
-      "headline": "AMPX: $374K Insider Buy After 70% Battery Pullback"
-    },
-    {
-      "rank": 3,
-      "region": "US",
-      "ticker": "CYPH",
-      "sector": "SEC 8-K Filings",
-      "price": "$10.03",
-      "above_low": "-76% off 52W high",
-      "contract": "SEC 8-K Items 1.01,7.01,9.01",
-      "upside": "+0% to +30%",
-      "score": "2/10",
-      "verdict": "Potential Value Trap",
-      "headline": "CYPH: Reverse Split & 96% 5Y Slide Signal Value Trap"
-    },
-    {
-      "rank": 4,
-      "region": "US",
-      "ticker": "MGNX",
-      "sector": "SEC 8-K Filings",
-      "price": "$2.06",
-      "above_low": "-59% off 52W high",
-      "contract": "SEC 8-K Items 1.01",
-      "upside": "+15% to +65%",
+      "region": "EU",
+      "ticker": "COK.DE",
+      "sector": "Technology",
+      "price": "\u20ac18.60",
+      "above_low": "+3.3% vs 52W low",
+      "contract": "\u20ac1.4M (0.3% mcap)",
+      "upside": "-5% to +25%",
       "score": "4/10",
-      "verdict": "Speculative Watch",
-      "headline": "MGNX: Trading Below Net Cash After Q3 Earnings Miss"
-    },
-    {
-      "rank": 5,
-      "region": "US",
-      "ticker": "LEU",
-      "sector": "Nuclear & Clean Power",
-      "price": "$70.94",
-      "above_low": "-80% off 52W high",
-      "contract": "SEC 8-K Items 7.01,9.01",
-      "upside": "+50% to +125%",
-      "score": "8/10",
-      "verdict": "Strong Rebound Setup",
-      "headline": "LEU: Oversold Enrichment Leader With $2.2B Cash"
+      "headline": "CANCOM (COK.DE) Wins $1.45M German IT Contract Near 52W Low"
     }
   ],
   "rebound_widget_slots": [
@@ -103,7 +52,7 @@
       "upside": "+60% to +150%",
       "score": "9/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "UEC: Insider Buys & $435M Cash Back Nuclear Rebound"
+      "headline": "UEC: Insider buys & $435M cash back oversold uranium rebound"
     },
     {
       "rank": 2,
@@ -113,10 +62,10 @@
       "price": "$7.27",
       "above_low": "-70% off 52W high",
       "contract": "Form 4 Insider Buys x1 ($374K)",
-      "upside": "+45% to +120%",
-      "score": "7/10",
+      "upside": "+50% to +140%",
+      "score": "8/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "AMPX: $374K Insider Buy After 70% Battery Pullback"
+      "headline": "AMPX: $374K insider buy & domestic battery deal fuel rebound"
     },
     {
       "rank": 3,
@@ -126,10 +75,10 @@
       "price": "$10.03",
       "above_low": "-76% off 52W high",
       "contract": "SEC 8-K Items 1.01,7.01,9.01",
-      "upside": "+0% to +30%",
+      "upside": "+10% to +40%",
       "score": "2/10",
       "verdict": "Potential Value Trap",
-      "headline": "CYPH: Reverse Split & 96% 5Y Slide Signal Value Trap"
+      "headline": "CYPH: Reverse split & 96% 5-yr slide signal value trap risk"
     },
     {
       "rank": 4,
@@ -139,10 +88,10 @@
       "price": "$2.06",
       "above_low": "-59% off 52W high",
       "contract": "SEC 8-K Items 1.01",
-      "upside": "+15% to +65%",
-      "score": "4/10",
+      "upside": "+35% to +100%",
+      "score": "5/10",
       "verdict": "Speculative Watch",
-      "headline": "MGNX: Trading Below Net Cash After Q3 Earnings Miss"
+      "headline": "MGNX: Trading below net cash after Q3 miss; pipeline key"
     },
     {
       "rank": 5,
@@ -152,21 +101,183 @@
       "price": "$70.94",
       "above_low": "-80% off 52W high",
       "contract": "SEC 8-K Items 7.01,9.01",
-      "upside": "+50% to +125%",
+      "upside": "+50% to +120%",
       "score": "8/10",
       "verdict": "Strong Rebound Setup",
-      "headline": "LEU: Oversold Enrichment Leader With $2.2B Cash"
+      "headline": "LEU: Oversold nuclear fuel leader with $2.2B cash cushion"
     }
   ],
-  "today_signals": [],
-  "recent_signals": [],
+  "today_signals": [
+    {
+      "id": "CONTRACT-TED-854161-2026",
+      "signal_type": "contract",
+      "region": "EU",
+      "currency": "EUR",
+      "run_date": "2026-12-14",
+      "ticker": "COK.DE",
+      "company_name": "CANCOM SE I",
+      "category": {
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "naics": "EU CPV 72000000"
+      },
+      "price": 18.6,
+      "fifty_two_week_low": 18.0,
+      "fifty_two_week_high": 29.45,
+      "pct_above_52w_low": 3.3,
+      "market_cap_m": 509.0,
+      "award": {
+        "award_id": "TED-854161-2026",
+        "amount_m": 1.45,
+        "amount_raw": 1453998.03,
+        "currency": "EUR",
+        "country": "DEU",
+        "agency": "Stadt Mannheim - Fachbereich Informationstechnologie (DEU)",
+        "award_date": "2026-12-09",
+        "description": "Germany \u2013 IT services: consulting, software development, Internet and support \u2013 Installations- und Konfigurationsarbeiten in Access und Sondernetzen",
+        "contract_to_mcap_pct": 0.29,
+        "source": "eu_ted_api",
+        "source_url": "https://ted.europa.eu/en/notice/-/detail/854161-2026"
+      },
+      "analyst": {
+        "target_mean": 23.78,
+        "analyst_upside_pct": 27.8,
+        "recommendation": "buy",
+        "analyst_count": 9
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "conviction_score": 4,
+        "risk_level": "Moderate",
+        "expected_upside_range": "-5% to +25%",
+        "expected_upside_low": -5.0,
+        "expected_upside_high": 25.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "CANCOM (COK.DE) Wins $1.45M German IT Contract Near 52W Low",
+        "recent_news_summary": "CANCOM SE (COK.DE) is trading near its 52-week low ($18.60 vs. $18.00 low) amid broader European IT services sector headwinds and cautious enterprise IT spending. Recent market sentiment has been subdued, with no major company-specific catalysts in the provided headlines, leaving the stock consolidating near multi-month support.",
+        "contract_impact_analysis": "The $1.45M contract from Stadt Mannheim for IT access and special network installation/configuration represents just 0.29% of CANCOM's $509.0M market cap. While it reinforces CANCOM's steady public-sector footprint in Germany, the award is immaterial on a standalone basis and will not meaningfully alter near-term revenue or EBITDA trajectories.",
+        "analyst_consensus_summary": "Wall Street maintains a constructive view with a Buy consensus across 9 analysts. The mean price target of $23.78 implies +27.8% upside from current levels, with targets ranging from $20.00 to $29.00.",
+        "bull_case": "A rebound in German public-sector and Mittelstand IT spending, margin expansion from higher-value managed services, and valuation mean reversion toward the $23.78 consensus target could drive shares higher from near 52-week lows.",
+        "bear_case": "Prolonged macroeconomic weakness in DACH IT budgets, competitive pricing pressure in public tenders, and potential execution or wage-inflation headwinds could keep the stock pinned near its $18.00 52-week low.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Egyptian private lender CIB signs $43.2mn financing deal with Turkey\u2019s consumer goods group Hayat",
+          "publisher": "IntelliNews",
+          "link": "http://www.intellinews.com/egyptian-private-lender-cib-signs-43-2mn-financing-deal-with-turkeys-consumer-goods-group-hayat/",
+          "published_at": "2026-12-13"
+        },
+        {
+          "title": "NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nice-tase-nice-stock-looks-131315220.html",
+          "published_at": "2026-12-12"
+        },
+        {
+          "title": "Italmobiliare (BIT:ITM) Stock Seems Reasonably Priced After Its 12% Run",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/italmobiliare-bit-itm-stock-seems-121357232.html",
+          "published_at": "2026-12-12"
+        },
+        {
+          "title": "Is Colruyt Group (ENXTBR:COLR) Getting Too Expensive On Cash Flow?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/colruyt-group-enxtbr-colr-getting-111148183.html",
+          "published_at": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "recent_signals": [
+    {
+      "id": "CONTRACT-TED-854161-2026",
+      "signal_type": "contract",
+      "region": "EU",
+      "currency": "EUR",
+      "run_date": "2026-12-14",
+      "ticker": "COK.DE",
+      "company_name": "CANCOM SE I",
+      "category": {
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "naics": "EU CPV 72000000"
+      },
+      "price": 18.6,
+      "fifty_two_week_low": 18.0,
+      "fifty_two_week_high": 29.45,
+      "pct_above_52w_low": 3.3,
+      "market_cap_m": 509.0,
+      "award": {
+        "award_id": "TED-854161-2026",
+        "amount_m": 1.45,
+        "amount_raw": 1453998.03,
+        "currency": "EUR",
+        "country": "DEU",
+        "agency": "Stadt Mannheim - Fachbereich Informationstechnologie (DEU)",
+        "award_date": "2026-12-09",
+        "description": "Germany \u2013 IT services: consulting, software development, Internet and support \u2013 Installations- und Konfigurationsarbeiten in Access und Sondernetzen",
+        "contract_to_mcap_pct": 0.29,
+        "source": "eu_ted_api",
+        "source_url": "https://ted.europa.eu/en/notice/-/detail/854161-2026"
+      },
+      "analyst": {
+        "target_mean": 23.78,
+        "analyst_upside_pct": 27.8,
+        "recommendation": "buy",
+        "analyst_count": 9
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "conviction_score": 4,
+        "risk_level": "Moderate",
+        "expected_upside_range": "-5% to +25%",
+        "expected_upside_low": -5.0,
+        "expected_upside_high": 25.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "CANCOM (COK.DE) Wins $1.45M German IT Contract Near 52W Low",
+        "recent_news_summary": "CANCOM SE (COK.DE) is trading near its 52-week low ($18.60 vs. $18.00 low) amid broader European IT services sector headwinds and cautious enterprise IT spending. Recent market sentiment has been subdued, with no major company-specific catalysts in the provided headlines, leaving the stock consolidating near multi-month support.",
+        "contract_impact_analysis": "The $1.45M contract from Stadt Mannheim for IT access and special network installation/configuration represents just 0.29% of CANCOM's $509.0M market cap. While it reinforces CANCOM's steady public-sector footprint in Germany, the award is immaterial on a standalone basis and will not meaningfully alter near-term revenue or EBITDA trajectories.",
+        "analyst_consensus_summary": "Wall Street maintains a constructive view with a Buy consensus across 9 analysts. The mean price target of $23.78 implies +27.8% upside from current levels, with targets ranging from $20.00 to $29.00.",
+        "bull_case": "A rebound in German public-sector and Mittelstand IT spending, margin expansion from higher-value managed services, and valuation mean reversion toward the $23.78 consensus target could drive shares higher from near 52-week lows.",
+        "bear_case": "Prolonged macroeconomic weakness in DACH IT budgets, competitive pricing pressure in public tenders, and potential execution or wage-inflation headwinds could keep the stock pinned near its $18.00 52-week low.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Egyptian private lender CIB signs $43.2mn financing deal with Turkey\u2019s consumer goods group Hayat",
+          "publisher": "IntelliNews",
+          "link": "http://www.intellinews.com/egyptian-private-lender-cib-signs-43-2mn-financing-deal-with-turkeys-consumer-goods-group-hayat/",
+          "published_at": "2026-12-13"
+        },
+        {
+          "title": "NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nice-tase-nice-stock-looks-131315220.html",
+          "published_at": "2026-12-12"
+        },
+        {
+          "title": "Italmobiliare (BIT:ITM) Stock Seems Reasonably Priced After Its 12% Run",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/italmobiliare-bit-itm-stock-seems-121357232.html",
+          "published_at": "2026-12-12"
+        },
+        {
+          "title": "Is Colruyt Group (ENXTBR:COLR) Getting Too Expensive On Cash Flow?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/colruyt-group-enxtbr-colr-getting-111148183.html",
+          "published_at": "2026-12-12"
+        }
+      ]
+    }
+  ],
   "rebound_signals": [
     {
       "id": "REBOUND-UEC",
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "UEC",
       "company_name": "Uranium Energy Corp.",
       "theme": "Nuclear & Clean Power",
@@ -241,12 +352,12 @@
         "expected_upside_range": "+60% to +150%",
         "expected_upside_low": 60.0,
         "expected_upside_high": 150.0,
-        "expected_timeframe": "6-18 months",
-        "widget_headline": "UEC: Insider Buys & $435M Cash Back Nuclear Rebound",
-        "why_it_dipped": "UEC pulled back 74.6% from its 52-week high amid broader uranium sector consolidation and profit-taking following its multi-year run. Short-term volatility around production ramp-up timelines has pushed RSI-14 down to an oversold 33.3.",
-        "why_it_can_rebound": "Three recent Form 4 insider buys totaling $252K signal strong management conviction at depressed levels, backed by an ultra-clean balance sheet with $434.7M in cash and just $2.5M in debt. Secular AI data-center power demand and domestic nuclear fuel contracting provide strong multi-quarter tailwinds.",
-        "recent_news_and_filings": "Recent SEC Form 8-K filings (Items 2.02, 7.01, 9.01) alongside Q1 2027 earnings call updates focused on production ramp-up and utility contracts. Wall Street maintains a Buy consensus with a $14.48 average target (+180.7% upside).",
-        "key_risks": "Uranium spot price volatility, potential delays in ISR production ramp-up, and equity dilution if capital expenditures exceed current cash reserves.",
+        "expected_timeframe": "9-18 months",
+        "widget_headline": "UEC: Insider buys & $435M cash back oversold uranium rebound",
+        "why_it_dipped": "UEC pulled back 74.6% from its 52-week high amid broader uranium sector consolidation and spot price volatility. Macro risk-off sentiment in commodities pressured high-beta nuclear equities despite intact long-term fundamentals.",
+        "why_it_can_rebound": "Three Form 4 insider buys totaling $252K signal management conviction at deeply oversold levels (RSI 33.3). Secular AI data-center power demand and U.S. domestic uranium production ramp-up provide strong multi-quarter catalysts.",
+        "recent_news_and_filings": "Recent SEC Form 8-K filings (Items 2.02, 7.01, 9.01) accompanied Q1 earnings focused on production ramp-up and utility contracting. Wall Street maintains a Buy consensus with a $14.48 average target (+180.7% upside).",
+        "key_risks": "Uranium spot price swings, operational execution risks during mine restarts, and potential equity dilution if capital expenditures accelerate.",
         "citations": []
       },
       "recent_news": [
@@ -281,7 +392,7 @@
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "AMPX",
       "company_name": "Amprius Technologies, Inc.",
       "theme": "AI Power & Grid Storage",
@@ -342,17 +453,17 @@
       "gemini": {
         "powered_by_gemini": true,
         "verdict": "Strong Rebound Setup",
-        "conviction_score": 7,
+        "conviction_score": 8,
         "risk_level": "High",
-        "expected_upside_range": "+45% to +120%",
-        "expected_upside_low": 45.0,
-        "expected_upside_high": 120.0,
-        "expected_timeframe": "6-15 months",
-        "widget_headline": "AMPX: $374K Insider Buy After 70% Battery Pullback",
-        "why_it_dipped": "AMPX retreated 70.0% from its 52-week high as investors took profits following an earlier 87% surge and rotated out of high-beta battery and grid-storage names.",
-        "why_it_can_rebound": "A $374K Form 4 insider buy underscores confidence in Amprius's silicon-anode battery commercialization and recent domestic battery supply deal. The company maintains a healthy cash-to-debt ratio ($60.7M cash vs. $7.1M debt).",
-        "recent_news_and_filings": "Recent headlines highlight institutional accumulation and a domestic battery supply agreement. Wall Street analysts hold a Strong Buy consensus with a $19.20 target (+164.1% upside).",
-        "key_risks": "Manufacturing scale-up execution, customer concentration, and potential future equity raises if cash burn accelerates during facility expansion.",
+        "expected_upside_range": "+50% to +140%",
+        "expected_upside_low": 50.0,
+        "expected_upside_high": 140.0,
+        "expected_timeframe": "9-18 months",
+        "widget_headline": "AMPX: $374K insider buy & domestic battery deal fuel rebound",
+        "why_it_dipped": "AMPX dropped 70.0% from its 52-week high following profit-taking after an earlier 87% rally and broader small-cap clean-tech valuation compression.",
+        "why_it_can_rebound": "A $374K Form 4 insider purchase and a new domestic battery supply deal highlight commercial traction in high-energy-density silicon-anode batteries. Strong balance sheet ($60.7M cash vs $7.1M debt) supports near-term scaling.",
+        "recent_news_and_filings": "SEC Form 4 shows $374K in insider buying alongside headlines noting institutional accumulation and domestic supply agreements. Wall Street rates AMPX a Strong Buy with a $19.20 target (+164.1%).",
+        "key_risks": "Manufacturing scale-up delays, customer concentration in aerospace/defense, and ongoing cash burn requiring future capital raises.",
         "citations": []
       },
       "recent_news": [
@@ -387,7 +498,7 @@
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "CYPH",
       "company_name": "Cypherpunk Technologies Inc.",
       "theme": "SEC 8-K Filings",
@@ -452,15 +563,15 @@
         "verdict": "Potential Value Trap",
         "conviction_score": 2,
         "risk_level": "Very High",
-        "expected_upside_range": "+0% to +30%",
-        "expected_upside_low": 0.0,
-        "expected_upside_high": 30.0,
-        "expected_timeframe": "12-18 months",
-        "widget_headline": "CYPH: Reverse Split & 96% 5Y Slide Signal Value Trap",
-        "why_it_dipped": "Cypherpunk Technologies collapsed 76.1% from its 52-week high (and 96% over five years), forcing a reverse stock split to maintain its Nasdaq listing.",
-        "why_it_can_rebound": "While it holds $56.0M in cash with zero debt and attracts speculative crypto/Zcash narrative interest, fundamentals remain disconnected from sustainable operating growth.",
-        "recent_news_and_filings": "Filed SEC Form 8-K (Items 1.01, 7.01, 9.01) and executed a reverse stock split to strengthen Nasdaq compliance. One analyst target sits at $45.00 (+348.7%).",
-        "key_risks": "Severe long-term value destruction, post-reverse-split selling pressure, Nasdaq delisting risk, and speculative crypto-beta volatility.",
+        "expected_upside_range": "+10% to +40%",
+        "expected_upside_low": 10.0,
+        "expected_upside_high": 40.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "CYPH: Reverse split & 96% 5-yr slide signal value trap risk",
+        "why_it_dipped": "CYPH has fallen 76.1% from its 52-week high and 96% over five years due to chronic value destruction, weak core asset management fundamentals, and Nasdaq listing compliance pressures.",
+        "why_it_can_rebound": "Any short-term bounce would likely rely on speculative crypto/Zcash treasury headlines or technical squeezes following its reverse stock split rather than fundamental earnings power.",
+        "recent_news_and_filings": "Recent SEC Form 8-K (Items 1.01, 7.01, 9.01) and announcements of a reverse stock split to maintain Nasdaq listing. Despite a $45.00 analyst target, market skepticism remains high.",
+        "key_risks": "Severe dilution risk, post-reverse-split selling pressure, speculative crypto treasury volatility, and lack of sustainable operating cash flow.",
         "citations": []
       },
       "recent_news": [
@@ -495,7 +606,7 @@
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "MGNX",
       "company_name": "MacroGenics, Inc.",
       "theme": "SEC 8-K Filings",
@@ -556,17 +667,17 @@
       "gemini": {
         "powered_by_gemini": true,
         "verdict": "Speculative Watch",
-        "conviction_score": 4,
+        "conviction_score": 5,
         "risk_level": "Very High",
-        "expected_upside_range": "+15% to +65%",
-        "expected_upside_low": 15.0,
-        "expected_upside_high": 65.0,
+        "expected_upside_range": "+35% to +100%",
+        "expected_upside_low": 35.0,
+        "expected_upside_high": 100.0,
         "expected_timeframe": "12-18 months",
-        "widget_headline": "MGNX: Trading Below Net Cash After Q3 Earnings Miss",
-        "why_it_dipped": "MacroGenics dropped 59.4% from its 52-week high after reporting a Q3 loss and missing revenue estimates, triggering biotech tax-loss and sentiment selling.",
-        "why_it_can_rebound": "Trading at a $131.7M market cap while holding $287.7M in cash ($34.9M debt), MGNX trades well below net cash, offering deep-value downside protection if clinical pipeline data stabilizes.",
-        "recent_news_and_filings": "Filed SEC Form 8-K (Item 1.01) and reported Q3 earnings misses. Wall Street maintains a Buy rating with a $7.00 target (+239.8% upside).",
-        "key_risks": "Clinical trial failures, persistent cash burn eroding the net-cash cushion, and lack of near-term commercial catalysts.",
+        "widget_headline": "MGNX: Trading below net cash after Q3 miss; pipeline key",
+        "why_it_dipped": "MGNX slid 59.4% from its 52-week high after reporting a Q3 loss and missing revenue estimates, triggering biotech investor capitulation.",
+        "why_it_can_rebound": "The stock trades below net cash ($287.7M cash vs $34.9M debt against a $131.7M market cap), offering a substantial valuation floor if clinical pipeline readouts or partnership milestones materialize.",
+        "recent_news_and_filings": "Filed SEC Form 8-K (Item 1.01) alongside Q3 earnings results. Wall Street maintains a Buy rating with a $7.00 price target (+239.8% upside).",
+        "key_risks": "Clinical trial failures, regulatory delays, high R&D cash burn eroding the cash cushion, and biotech sector sentiment.",
         "citations": []
       },
       "recent_news": [
@@ -601,7 +712,7 @@
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "LEU",
       "company_name": "Centrus Energy Corp.",
       "theme": "Nuclear & Clean Power",
@@ -655,8 +766,8 @@
         ]
       },
       "analyst": {
-        "target_mean": 160.2,
-        "analyst_upside_pct": 125.8,
+        "target_mean": 158.35,
+        "analyst_upside_pct": 123.2,
         "recommendation": "buy",
         "analyst_count": 20
       },
@@ -665,15 +776,15 @@
         "verdict": "Strong Rebound Setup",
         "conviction_score": 8,
         "risk_level": "High",
-        "expected_upside_range": "+50% to +125%",
+        "expected_upside_range": "+50% to +120%",
         "expected_upside_low": 50.0,
-        "expected_upside_high": 125.0,
+        "expected_upside_high": 120.0,
         "expected_timeframe": "9-18 months",
-        "widget_headline": "LEU: Oversold Enrichment Leader With $2.2B Cash",
-        "why_it_dipped": "Centrus Energy dropped 79.5% from its 52-week high due to a broad selloff across nuclear fuel and SMR-linked equities, alongside concerns over near-term enrichment capacity timelines.",
-        "why_it_can_rebound": "As a premier US-based HALEU and LEU enrichment play, Centrus holds $2.24B in cash against $1.18B in debt, giving it substantial liquidity to execute government and utility contracts. Oversold technicals (RSI 33.6) set up a sharp mean-reversion bounce.",
-        "recent_news_and_filings": "Filed SEC Form 8-K (Items 7.01, 9.01) while nuclear peers face mixed analyst commentary. Wall Street maintains a Buy rating with a $160.20 price target (+125.8% implied upside).",
-        "key_risks": "Heavy capital intensity, reliance on US Department of Energy funding and regulatory approvals, and high debt load ($1.18B) relative to operating cash flow.",
+        "widget_headline": "LEU: Oversold nuclear fuel leader with $2.2B cash cushion",
+        "why_it_dipped": "LEU plunged 79.5% from its 52-week high during a sharp sector-wide selloff in nuclear fuel and SMR-related equities, pushing its RSI-14 down to an oversold 33.6.",
+        "why_it_can_rebound": "As a key domestic supplier of HALEU nuclear fuel, LEU sits at the center of AI data-center power and U.S. energy security policy, backed by $2.24B in cash against $1.18B in debt.",
+        "recent_news_and_filings": "Filed SEC Form 8-K (Items 7.01, 9.01) amid broader nuclear sector volatility. Wall Street maintains a Buy rating with a $158.35 target (+123.2% upside).",
+        "key_risks": "High capital intensity, government contract timing delays, and sensitivity to nuclear policy or utility procurement cycles.",
         "citations": []
       },
       "recent_news": [
@@ -708,7 +819,7 @@
       "signal_type": "rebound",
       "region": "US",
       "currency": "USD",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "AMPY",
       "company_name": "Amplify Energy Corp.",
       "theme": "SEC 8-K Filings",
@@ -773,15 +884,15 @@
         "verdict": "Speculative Watch",
         "conviction_score": 5,
         "risk_level": "High",
-        "expected_upside_range": "+20% to +70%",
-        "expected_upside_low": 20.0,
-        "expected_upside_high": 70.0,
-        "expected_timeframe": "6-12 months",
-        "widget_headline": "AMPY: Debt-Light Small-Cap E&P Oversold on Oil Dip",
-        "why_it_dipped": "Amplify Energy fell 53.5% from its 52-week high as sliding Brent crude prices pressured small-cap upstream E&P valuations.",
-        "why_it_can_rebound": "Management has simplified the portfolio and reduced net debt ($10.0M cash vs. $5.5M debt) to focus on Beta and Bairoil asset growth, positioning the stock for torque if oil prices stabilize.",
-        "recent_news_and_filings": "Filed SEC Form 8-K (Items 1.01, 2.03, 9.01) alongside Q3 earnings and portfolio-simplification updates. Analyst target sits at $7.75 (+145.3%).",
-        "key_risks": "Direct exposure to crude oil and natural gas price declines, small-cap illiquidity, and limited cash buffer ($10.0M).",
+        "expected_upside_range": "+25% to +75%",
+        "expected_upside_low": 25.0,
+        "expected_upside_high": 75.0,
+        "expected_timeframe": "9-15 months",
+        "widget_headline": "AMPY: Debt-free push & Beta/Bairoil focus amid oil slide",
+        "why_it_dipped": "AMPY fell 53.5% off its 52-week high as sliding Brent crude prices pressured small-cap upstream oil and gas producers.",
+        "why_it_can_rebound": "Management is simplifying its portfolio and moving toward a debt-free balance sheet ($10.0M cash vs $5.5M debt) to focus on Beta and Bairoil asset growth, positioning it for operating leverage if oil stabilizes.",
+        "recent_news_and_filings": "Filed SEC Form 8-K (Items 1.01, 2.03, 9.01) alongside Q3 earnings and portfolio simplification updates. Analysts see a $7.75 target (+145.3%).",
+        "key_risks": "Sustained crude oil price weakness, small-cap illiquidity, and execution risks at Beta and Bairoil.",
         "citations": []
       },
       "recent_news": [
@@ -812,111 +923,11 @@
       ]
     },
     {
-      "id": "REBOUND-ITM.L",
-      "signal_type": "rebound",
-      "region": "EU",
-      "currency": "GBP",
-      "run_date": "2026-12-13",
-      "ticker": "ITM.L",
-      "company_name": "ITM POWER PLC ORD 5P",
-      "theme": "EU Clean Energy & Grid",
-      "category": {
-        "sector": "Industrials",
-        "industry": "Specialty Industrial Machinery"
-      },
-      "price": 0.59,
-      "fifty_two_week_low": 0.57,
-      "fifty_two_week_high": 2.2,
-      "pct_below_52w_high": 73.0,
-      "pct_above_52w_low": 3.2,
-      "market_cap_m": 409.5,
-      "technicals": {
-        "rsi_14": 34.9,
-        "volume_ratio_20d": 0.86,
-        "is_green_reversal": false,
-        "rebound_score": 44,
-        "score_breakdown": {
-          "insider_buying": 0,
-          "sec_filings": 0,
-          "pullback_technicals": 18,
-          "analyst_upside": 14,
-          "balance_sheet": 12
-        }
-      },
-      "fundamentals": {
-        "total_cash_m": 215.6,
-        "total_debt_m": 14.1,
-        "cash_to_debt_ratio": 15.3,
-        "revenue_growth_pct": 143.9,
-        "balance_sheet_healthy": true
-      },
-      "sec_catalysts": {
-        "discovery_source": "watchlist",
-        "tags": [],
-        "insider_buy_count": 0,
-        "insider_buy_value_usd": 0.0,
-        "insider_names": [],
-        "recent_8k_count": 0,
-        "recent_8k_items": [],
-        "recent_13d_13g_count": 0,
-        "latest_filing_date": "",
-        "filing_urls": []
-      },
-      "analyst": {
-        "target_mean": 1.33,
-        "analyst_upside_pct": 123.9,
-        "recommendation": "none",
-        "analyst_count": 11
-      },
-      "gemini": {
-        "powered_by_gemini": true,
-        "verdict": "Speculative Watch",
-        "conviction_score": 6,
-        "risk_level": "High",
-        "expected_upside_range": "+35% to +90%",
-        "expected_upside_low": 35.0,
-        "expected_upside_high": 90.0,
-        "expected_timeframe": "12-24 months",
-        "widget_headline": "ITM.L: Goldman Upgrade & GBP 216M Cash Cushion Dip",
-        "why_it_dipped": "ITM Power slid 73.0% from its 52-week high despite operational progress, weighed down by sector-wide green hydrogen project delays and higher-for-longer rate pressures.",
-        "why_it_can_rebound": "With GBP 215.6M in cash against just GBP 14.1M in debt, ITM has ample runway to weather hydrogen adoption delays. Oversold RSI (34.9) and a recent Goldman Sachs upgrade improve the near-term risk-reward.",
-        "recent_news_and_filings": "Goldman Sachs upgraded ITM Power citing improved risk-reward following the share slump, alongside steady FY earnings progress. Consensus target stands at GBP 1.33 (+123.9%).",
-        "key_risks": "Continued cash burn, slow final investment decisions (FIDs) on European electrolyzer projects, and lack of near-term profitability.",
-        "citations": []
-      },
-      "recent_news": [
-        {
-          "title": "Goldman upgrades ITM Power as share slump improves risk-reward balance",
-          "publisher": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-upgrades-itm-power-share-123339048.html",
-          "published_at": "2026-11-24"
-        },
-        {
-          "title": "Sat Out ITM Power's Rally? Here Is What Holders Saw",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sat-itm-powers-rally-holders-161140236.html",
-          "published_at": "2026-10-29"
-        },
-        {
-          "title": "ITM Power (AIM:ITM) Stock Price Slides Despite FY Earnings Progress",
-          "publisher": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/itm-power-aim-itm-stock-031948482.html",
-          "published_at": "2026-10-21"
-        },
-        {
-          "title": "Kodal Minerals, Sunda Energy, Gelion, ITM Power - Small Cap Snapshot",
-          "publisher": "Proactive",
-          "link": "https://finance.yahoo.com/video/kodal-minerals-sunda-energy-gelion-084926137.html",
-          "published_at": "2026-10-19"
-        }
-      ]
-    },
-    {
       "id": "REBOUND-CWR.L",
       "signal_type": "rebound",
       "region": "EU",
       "currency": "GBP",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "CWR.L",
       "company_name": "CERES POWER HOLDINGS PLC ORD 10",
       "theme": "EU Clean Energy & Grid",
@@ -971,17 +982,17 @@
       "gemini": {
         "powered_by_gemini": true,
         "verdict": "Speculative Watch",
-        "conviction_score": 5,
+        "conviction_score": 6,
         "risk_level": "High",
-        "expected_upside_range": "+30% to +100%",
+        "expected_upside_range": "+30% to +90%",
         "expected_upside_low": 30.0,
-        "expected_upside_high": 100.0,
+        "expected_upside_high": 90.0,
         "expected_timeframe": "12-24 months",
-        "widget_headline": "CWR.L: Asset-Light Fuel Cell Play Down 74% Off Highs",
-        "why_it_dipped": "Ceres Power dropped 74.1% from its 52-week high as UK clean-energy and fuel-cell equities sold off on slower commercial licensing conversion and macro rate headwinds.",
-        "why_it_can_rebound": "Ceres holds GBP 172.0M in cash with minimal debt (GBP 2.0M), supporting its asset-light solid-oxide fuel cell and electrolyzer licensing model. New OEM royalty agreements could act as sharp re-rating catalysts.",
-        "recent_news_and_filings": "Featured on UK growth watchlists following its steep pullback. Wall Street analysts maintain a Buy rating with a GBP 7.83 average target (+246.1% upside).",
-        "key_risks": "Lumpy licensing revenue, partner execution delays, and prolonged negative free cash flow.",
+        "widget_headline": "CWR.L: \u00a3172M cash supports UK clean-tech licensing rebound",
+        "why_it_dipped": "CWR.L dropped 74.1% from its 52-week high due to European clean-energy sector derating and slower-than-expected commercial fuel cell and electrolyzer adoption.",
+        "why_it_can_rebound": "A debt-light balance sheet (\u00a3172.0M cash vs \u00a32.0M debt) provides ample runway to monetize its solid oxide licensing model as industrial decarbonization orders recover.",
+        "recent_news_and_filings": "Featured on UK growth stock watchlists with a Wall Street Buy consensus and a \u00a37.83 target (+246.1% upside).",
+        "key_risks": "Partner project delays, prolonged hydrogen/fuel-cell commercialization timelines, and ongoing operating losses.",
         "citations": []
       },
       "recent_news": [
@@ -1012,11 +1023,111 @@
       ]
     },
     {
+      "id": "REBOUND-ITM.L",
+      "signal_type": "rebound",
+      "region": "EU",
+      "currency": "GBP",
+      "run_date": "2026-12-14",
+      "ticker": "ITM.L",
+      "company_name": "ITM POWER PLC ORD 5P",
+      "theme": "EU Clean Energy & Grid",
+      "category": {
+        "sector": "Industrials",
+        "industry": "Specialty Industrial Machinery"
+      },
+      "price": 0.59,
+      "fifty_two_week_low": 0.57,
+      "fifty_two_week_high": 2.2,
+      "pct_below_52w_high": 73.0,
+      "pct_above_52w_low": 3.2,
+      "market_cap_m": 409.5,
+      "technicals": {
+        "rsi_14": 34.9,
+        "volume_ratio_20d": 0.86,
+        "is_green_reversal": false,
+        "rebound_score": 44,
+        "score_breakdown": {
+          "insider_buying": 0,
+          "sec_filings": 0,
+          "pullback_technicals": 18,
+          "analyst_upside": 14,
+          "balance_sheet": 12
+        }
+      },
+      "fundamentals": {
+        "total_cash_m": 215.6,
+        "total_debt_m": 14.1,
+        "cash_to_debt_ratio": 15.3,
+        "revenue_growth_pct": 143.9,
+        "balance_sheet_healthy": true
+      },
+      "sec_catalysts": {
+        "discovery_source": "watchlist",
+        "tags": [],
+        "insider_buy_count": 0,
+        "insider_buy_value_usd": 0.0,
+        "insider_names": [],
+        "recent_8k_count": 0,
+        "recent_8k_items": [],
+        "recent_13d_13g_count": 0,
+        "latest_filing_date": "",
+        "filing_urls": []
+      },
+      "analyst": {
+        "target_mean": 1.33,
+        "analyst_upside_pct": 123.9,
+        "recommendation": "none",
+        "analyst_count": 11
+      },
+      "gemini": {
+        "powered_by_gemini": true,
+        "verdict": "Speculative Watch",
+        "conviction_score": 5,
+        "risk_level": "High",
+        "expected_upside_range": "+25% to +80%",
+        "expected_upside_low": 25.0,
+        "expected_upside_high": 80.0,
+        "expected_timeframe": "12-24 months",
+        "widget_headline": "ITM.L: Goldman upgrade & \u00a3215M cash offset hydrogen slump",
+        "why_it_dipped": "ITM.L slid 73.0% from its 52-week high despite FY earnings progress, weighed down by persistent skepticism over green hydrogen project economics and sector-wide cash burn.",
+        "why_it_can_rebound": "A strong \u00a3215.6M cash position against \u00a314.1M debt and a recent Goldman Sachs upgrade on improved risk-reward could attract value-oriented clean-tech buyers at RSI 34.9.",
+        "recent_news_and_filings": "Goldman Sachs upgraded ITM Power following the share slump; analysts see a \u00a31.33 target (+123.9% upside).",
+        "key_risks": "Slow electrolyzer order conversion, customer FID delays, and continued cash burn until scale is achieved.",
+        "citations": []
+      },
+      "recent_news": [
+        {
+          "title": "Goldman upgrades ITM Power as share slump improves risk-reward balance",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-upgrades-itm-power-share-123339048.html",
+          "published_at": "2026-11-24"
+        },
+        {
+          "title": "Sat Out ITM Power's Rally? Here Is What Holders Saw",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sat-itm-powers-rally-holders-161140236.html",
+          "published_at": "2026-10-29"
+        },
+        {
+          "title": "ITM Power (AIM:ITM) Stock Price Slides Despite FY Earnings Progress",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/itm-power-aim-itm-stock-031948482.html",
+          "published_at": "2026-10-21"
+        },
+        {
+          "title": "Kodal Minerals, Sunda Energy, Gelion, ITM Power - Small Cap Snapshot",
+          "publisher": "Proactive",
+          "link": "https://finance.yahoo.com/video/kodal-minerals-sunda-energy-gelion-084926137.html",
+          "published_at": "2026-10-19"
+        }
+      ]
+    },
+    {
       "id": "REBOUND-AIXA.DE",
       "signal_type": "rebound",
       "region": "EU",
       "currency": "EUR",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "AIXA.DE",
       "company_name": "AIXTRON SE N",
       "theme": "EU Semis & Tech",
@@ -1071,17 +1182,17 @@
       "gemini": {
         "powered_by_gemini": true,
         "verdict": "Strong Rebound Setup",
-        "conviction_score": 7,
+        "conviction_score": 8,
         "risk_level": "Moderate",
         "expected_upside_range": "+30% to +55%",
         "expected_upside_low": 30.0,
         "expected_upside_high": 55.0,
         "expected_timeframe": "6-12 months",
-        "widget_headline": "AIXA.DE: Buyback & ALD Deal Anchor EU Semi Rebound",
-        "why_it_dipped": "Aixtron fell 53.4% from its 52-week high amid a broader European semiconductor equipment selloff driven by Fed rate-hike fears and AI capital-spending concerns.",
-        "why_it_can_rebound": "Aixtron boasts a fortress balance sheet ($944.8M cash vs. $357.4M debt) and is actively deploying capital via a share buyback and the acquisition of ALD firm ISAC Research. Secular demand for GaN/SiC power electronics remains intact.",
-        "recent_news_and_filings": "Announced a share buyback program and agreement to acquire ISAC Research, even as macro AI chip headlines weighed on EU semis. Analysts rate it a Buy with a EUR 44.98 target (+54.1% upside).",
-        "key_risks": "Prolonged EV and industrial power-semiconductor demand softness, customer capex deferrals, and European macro headwinds.",
+        "widget_headline": "AIXA.DE: Share buyback & \u20ac945M cash anchor semi rebound",
+        "why_it_dipped": "AIXA.DE fell 53.4% from its 52-week high as European semiconductor equipment stocks sold off on Fed rate fears and AI capex funding worries.",
+        "why_it_can_rebound": "Aixtron boasts a fortress balance sheet (\u20ac944.8M cash vs \u20ac357.4M debt), is acquiring ALD firm ISAC Research, and launched a share buyback to capitalize on the valuation dip.",
+        "recent_news_and_filings": "Announced ISAC Research acquisition and share buyback program; Wall Street holds a Buy rating with a \u20ac44.98 target (+54.1% upside).",
+        "key_risks": "Cyclical semiconductor capex slowdowns, SiC/GaN demand lumpiness, and macro rate headwinds.",
         "citations": []
       },
       "recent_news": [
@@ -1116,7 +1227,7 @@
       "signal_type": "rebound",
       "region": "EU",
       "currency": "EUR",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "SOI.PA",
       "company_name": "SOITEC",
       "theme": "EU Semis & Tech",
@@ -1170,18 +1281,18 @@
       },
       "gemini": {
         "powered_by_gemini": true,
-        "verdict": "Speculative Watch",
-        "conviction_score": 6,
+        "verdict": "Strong Rebound Setup",
+        "conviction_score": 7,
         "risk_level": "Moderate",
-        "expected_upside_range": "+25% to +50%",
+        "expected_upside_range": "+25% to +55%",
         "expected_upside_low": 25.0,
-        "expected_upside_high": 50.0,
-        "expected_timeframe": "9-15 months",
-        "widget_headline": "SOI.PA: EU Substrate Leader Eyes AI Data-Center Bounce",
-        "why_it_dipped": "Soitec pulled back 46.5% from its 52-week high due to cyclical smartphone inventory digestion and broad European semiconductor sector weakness.",
-        "why_it_can_rebound": "Soitec's proprietary engineered substrates remain critical for RF-SOI, FD-SOI, and emerging cloud/AI data-center photonics. Sentiment is stabilizing after recent macro-driven selloffs.",
-        "recent_news_and_filings": "Highlighted among Eurozone AI cloud/data-center beneficiaries despite sector volatility. Wall Street maintains a Buy rating with a EUR 165.16 target (+54.0% upside).",
-        "key_risks": "High debt load ($1.10B vs. $1.25B cash), sluggish smartphone end-market recovery, and margin pressure from lower fab utilization.",
+        "expected_upside_high": 55.0,
+        "expected_timeframe": "6-12 months",
+        "widget_headline": "SOI.PA: Eurozone AI data-center semi play eyes 54% upside",
+        "why_it_dipped": "SOI.PA declined 46.5% from its 52-week high alongside broader European semiconductor weakness driven by AI spending concerns and macro rate jitters.",
+        "why_it_can_rebound": "Positioned in cloud and data-center substrate growth with \u20ac1.25B in cash vs \u20ac1.10B in debt, Soitec is well-placed to recover as AI sentiment stabilizes.",
+        "recent_news_and_filings": "Highlighted among Eurozone AI data-center plays; Wall Street maintains a Buy consensus with a \u20ac165.16 target (+54.0% upside).",
+        "key_risks": "Smartphone and automotive inventory destocking, high debt load relative to cash, and cyclical foundry demand.",
         "citations": []
       },
       "recent_news": [
@@ -1216,7 +1327,7 @@
       "signal_type": "rebound",
       "region": "EU",
       "currency": "EUR",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "VLA.PA",
       "company_name": "VALNEVA SE",
       "theme": "EU Semis & Tech",
@@ -1271,17 +1382,17 @@
       "gemini": {
         "powered_by_gemini": true,
         "verdict": "Speculative Watch",
-        "conviction_score": 5,
+        "conviction_score": 6,
         "risk_level": "High",
-        "expected_upside_range": "+25% to +80%",
-        "expected_upside_low": 25.0,
-        "expected_upside_high": 80.0,
+        "expected_upside_range": "+30% to +85%",
+        "expected_upside_low": 30.0,
+        "expected_upside_high": 85.0,
         "expected_timeframe": "9-18 months",
-        "widget_headline": "VLA.PA: $75M US DoD Contract Supports Biotech Bounce",
-        "why_it_dipped": "Valneva declined 55.5% from its 52-week high amid broader European biotech weakness and investor caution around commercial vaccine launch trajectories.",
-        "why_it_can_rebound": "Securing a $75M US Department of Defense contract for its Japanese encephalitis vaccine provides non-dilutive revenue visibility, complemented by recent analyst upgrades.",
-        "recent_news_and_filings": "Announced a $75M US DoD vaccine contract and received an analyst upgrade to Buy. Wall Street's EUR 6.18 target implies +169.8% upside.",
-        "key_risks": "High debt burden (EUR 210.2M debt vs. EUR 85.2M cash), ongoing R&D cash burn, and potential regulatory or commercialization setbacks.",
+        "widget_headline": "VLA.PA: $75M US DoD vaccine deal aids leveraged biotech",
+        "why_it_dipped": "VLA.PA pulled back 55.5% from its 52-week high amid European biotech risk-off sentiment and concerns over its net debt load (\u20ac85.2M cash vs \u20ac210.2M debt).",
+        "why_it_can_rebound": "A new $75M U.S. Department of Defense contract for its Japanese encephalitis vaccine validates commercial demand and supports near-term revenue visibility.",
+        "recent_news_and_filings": "Secured $75M US DoD contract and received analyst upgrades to Buy with a \u20ac6.18 target (+169.8% upside).",
+        "key_risks": "High net debt leverage, potential equity dilution, and regulatory or commercial launch execution risks.",
         "citations": []
       },
       "recent_news": [
@@ -1316,7 +1427,7 @@
       "signal_type": "rebound",
       "region": "EU",
       "currency": "EUR",
-      "run_date": "2026-12-13",
+      "run_date": "2026-12-14",
       "ticker": "XFAB.PA",
       "company_name": "X-FAB SILICON FOUNDRIES SE",
       "theme": "EU Semis & Tech",
@@ -1363,25 +1474,25 @@
         "filing_urls": []
       },
       "analyst": {
-        "target_mean": 7.75,
-        "analyst_upside_pct": 71.0,
+        "target_mean": 7.76,
+        "analyst_upside_pct": 71.1,
         "recommendation": "none",
         "analyst_count": 7
       },
       "gemini": {
         "powered_by_gemini": true,
-        "verdict": "Potential Value Trap",
-        "conviction_score": 3,
+        "verdict": "Speculative Watch",
+        "conviction_score": 5,
         "risk_level": "High",
-        "expected_upside_range": "+10% to +40%",
-        "expected_upside_low": 10.0,
-        "expected_upside_high": 40.0,
-        "expected_timeframe": "12-24 months",
-        "widget_headline": "XFAB.PA: Heavy Debt Clouding Foundry Recovery Hopes",
-        "why_it_dipped": "X-FAB plunged 71.4% from its 52-week high due to automotive/industrial semiconductor inventory corrections and repeated fair-value cuts.",
-        "why_it_can_rebound": "A book-to-bill ratio above 1.0 in recent earnings hints at early order stabilization, and any cyclical recovery in analog/mixed-signal foundry demand could spark a relief rally.",
-        "recent_news_and_filings": "Recent earnings calls highlighted book-to-bill above 1.0, but analysts have trimmed fair-value estimates. Consensus target is EUR 7.75 (+71.0%).",
-        "key_risks": "Heavy debt load (EUR 511.5M debt vs. EUR 196.0M cash), high capital expenditure requirements, and prolonged automotive chip weakness.",
+        "expected_upside_range": "+20% to +60%",
+        "expected_upside_low": 20.0,
+        "expected_upside_high": 60.0,
+        "expected_timeframe": "9-18 months",
+        "widget_headline": "XFAB.PA: Book-to-bill >1.0 battles high debt after 71% drop",
+        "why_it_dipped": "XFAB.PA tumbled 71.4% from its 52-week high following fair value cuts and concerns over analog/mixed-signal foundry demand and elevated leverage (\u20ac196.0M cash vs \u20ac511.5M debt).",
+        "why_it_can_rebound": "A book-to-bill ratio above 1.0 in recent quarterly results suggests early order stabilization that could spark a relief rally if margins hold.",
+        "recent_news_and_filings": "Q2 2026 earnings highlighted book-to-bill above 1.0 despite fair value cuts; analysts see a \u20ac7.76 target (+71.1% upside).",
+        "key_risks": "High net debt burden, automotive/industrial end-market weakness, and capital-intensive foundry utilization pressures.",
         "citations": []
       },
       "recent_news": [
